@@ -6,7 +6,7 @@ Hello! Welcome to the Creative Media R&D wiki!
 ## ゼミ全体活動
 
 * [Grayscale展　（2018年2月）](https://github.com/dominickchen/cmrd/wiki/exhibition:Grayscale)
-* ゼミ自由制作発表　（2018年7月）
+* [ゼミ自由制作発表　（2018年7月）](https://github.com/dominickchen/cmrd/wiki/free_project_2018spring)
 * [Aging展　（2018年12月）](https://github.com/dominickchen/cmrd/wiki/exhibition:Aging)
 
 ## 個別活動
