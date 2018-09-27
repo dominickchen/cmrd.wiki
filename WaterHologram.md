@@ -36,3 +36,11 @@
 4. センサーで取得した距離をもとに、Unity上で魚を動かす
 5. Unityの実行画面を画面共有アプリでiPadにリアルタイム投影
 6. iPadに写った画面を擬似ホログラム装置に反射させる
+
+### 1. Blenderで魚のモデリング＆アニメーションを作る。
+[![Image from Gyazo](https://i.gyazo.com/e6477f51568c9f25bc947c2a9b3acba2.png)](https://gyazo.com/e6477f51568c9f25bc947c2a9b3acba2)
+
+モデリングやアニメーションに関しては経験があったので苦は特になかったです。<br>
+なおローポリゴンで動物のモデリングをするときは、「[Time Locker](https://itunes.apple.com/jp/app/time-locker-shooter/id1114692553?mt=8)」というゲームの作者otsuka氏の以下のツイートが役立ちます。<br>
+※植物を作るのには不向きです<br>
+【[挫折した人でもできるかもしれない3Dモデリング（ローポリ）](https://twitter.com/otsuka_game/status/915371448776007680)】
