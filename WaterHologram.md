@@ -44,3 +44,8 @@
 なおローポリゴンで動物のモデリングをするときは、「[Time Locker](https://itunes.apple.com/jp/app/time-locker-shooter/id1114692553?mt=8)」というゲームの作者otsuka氏の以下のツイートが役立ちます。<br>
 ※植物を作るのには不向きです<br>
 【[挫折した人でもできるかもしれない3Dモデリング（ローポリ）](https://twitter.com/otsuka_game/status/915371448776007680)】
+
+モデルができたら、Unityに取り込めるようにfbx形式でエクスポートします。
+
+### 2. 作ったモデルをUnityに取り込み、ホログラム用の映像に変換
+<img src="https://i.gyazo.com/821864779a06e0aeab3fadf4bf98cb3b.gif" width="480px" height="270px">
