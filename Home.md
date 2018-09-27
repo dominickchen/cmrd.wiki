@@ -1,4 +1,4 @@
-Welcome to the Creative Media R&D wiki!
+Hello! Welcome to the Creative Media R&D wiki! 
 
 主にクリエイティブ・メディアR&Dゼミの制作プロセスを記録していきます。
 先輩たちから後輩たちへ、成功も失敗も含めて、ノウハウと気付きを継承していきましょう。
