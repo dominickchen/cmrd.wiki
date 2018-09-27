@@ -45,7 +45,15 @@
 ※植物を作るのには不向きです<br>
 【[挫折した人でもできるかもしれない3Dモデリング（ローポリ）](https://twitter.com/otsuka_game/status/915371448776007680)】
 
+<img src="https://i.gyazo.com/821864779a06e0aeab3fadf4bf98cb3b.gif" width="480px" height="270px"><br>
 モデルができたら、Unityに取り込めるようにfbx形式でエクスポートします。
 
 ### 2. 作ったモデルをUnityに取り込み、ホログラム用の映像に変換
-<img src="https://i.gyazo.com/821864779a06e0aeab3fadf4bf98cb3b.gif" width="480px" height="270px">
+[![Image from Gyazo](https://i.gyazo.com/71ff64fc3f1f395102d2a31edde78b0f.gif)](https://gyazo.com/71ff64fc3f1f395102d2a31edde78b0f)<br>
+図の左側のように、インポートした3Dモデルの周り四方向にカメラを置いて、出力したのが右のものになります。<br>
+これは以下の動画を参考にしました。<br>
+【[Pepper's Ghost Hologram Pyramid Unity](https://www.youtube.com/watch?v=7AFRGV4mze8)】<br>
+ただしこのままだと魚がアニメーションしていないので、Blenderで作ったアニメーションをUnity上でループさせるようにします。<br>
+以下を参考にしました。<br>
+【[【Unity開発】Animator Controllerまとめ 3Dユニティちゃん【ひよこエッセンス】](http://hiyotama.hatenablog.com/entry/2015/06/27/09000)】<br>
+黄色い魚の方はなぜかうまくループできなかったため、ボツとしました。
