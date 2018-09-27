@@ -4,7 +4,8 @@ Welcome to the Creative Media R&D wiki!
 先輩たちから後輩たちへ、成功も失敗も含めて、ノウハウと気付きを継承していきましょう。
 
 ## ゼミ全体活動
-* Grayscale展　（2018年2月）
+
+* [Grayscale展　（2018年2月）](https://github.com/dominickchen/cmrd/wiki/exhibition:Grayscale)
 * ゼミ自由制作発表　（2018年7月）
 * Aging展　（2018年12月）
 
