@@ -41,6 +41,10 @@
 5. Unityの実行画面を画面共有アプリでiPadにリアルタイム投影
 6. iPadに写った画面を擬似ホログラム装置に反射させる
 
+### 利用するソフトウェア一覧
+[![Image from Gyazo](https://i.gyazo.com/00ea253facc265a24b7e7beb6b6f48b0.png)](https://gyazo.com/00ea253facc265a24b7e7beb6b6f48b0)<br>
+基本的にはすべて無料です。
+
 ### 1. Blenderで魚のモデリング＆アニメーションを作る
 [![Image from Gyazo](https://i.gyazo.com/e6477f51568c9f25bc947c2a9b3acba2.png)](https://gyazo.com/e6477f51568c9f25bc947c2a9b3acba2)
 
