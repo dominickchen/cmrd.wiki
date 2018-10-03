@@ -9,3 +9,5 @@ How to：まずは、紙の本の背表紙、裏表紙、表表紙をスキャ�
 
 
 ![](https://files.slack.com/files-pri/T4T9AEG6P-FAQRFB9QA/image_uploaded_from_ios.jpg)
+
+
