@@ -8,6 +8,6 @@ How to：まずは、紙の本の背表紙、裏表紙、表表紙をスキャ�
 また、本棚はホームセンターで木材を購入し、自分で理工キャンパスのものづくり工房で作った。見た目を面白くしようと左右非対称にした。
 
 
-![](https://files.slack.com/files-pri/T4T9AEG6P-FAQRFB9QA/image_uploaded_from_ios.jpg)
+
 
 
