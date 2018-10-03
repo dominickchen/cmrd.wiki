@@ -8,6 +8,7 @@
 
 ### 作品リスト
 *  [未来縁日](https://github.com/dominickchen/cmrd/wiki/未来縁日)
+*  [WaterHologram](https://github.com/dominickchen/cmrd/wiki/WaterHologram)
 
 
 ### 展示デザイン
