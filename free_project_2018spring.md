@@ -7,7 +7,7 @@
 
 
 ### 作品リスト
-*  未来縁日
+*  [未来縁日](https://github.com/dominickchen/cmrd/wiki/未来縁日)
 
 
 ### 展示デザイン
