@@ -8,7 +8,7 @@
 
 ### 作品リスト
 * [DigitalBookShelf](https://github.com/dominickchen/cmrd/wiki/DigitalBookShelf)
-* Chopping Schope
+* [Chopping Schope](https://github.com/dominickchen/cmrd/wiki/Chopping-Scope)
 * 心臓祭器
 * グレースケールカクテル
 
