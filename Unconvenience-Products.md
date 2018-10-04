@@ -29,3 +29,4 @@
 本製作は以下の5つのプロダクトから構成される。
 * [使えま銭](https://github.com/dominickchen/cmrd/wiki/%E4%BD%BF%E3%81%88%E3%81%BE%E9%8A%AD)
 * [Maze Tissue](https://github.com/dominickchen/cmrd/wiki/Maze-Tissue)
+* [DASA PHONE](https://github.com/dominickchen/cmrd/wiki/DASA-PHONE)
