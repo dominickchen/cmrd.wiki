@@ -1,12 +1,4 @@
-![hebereke](https://gyazo.com/b6a33f3c22837f55ceff5aad9d1db2ea)
-![a](https://gyazo.com/204a8024b789e88029db8910801826ed)
-![b](https://gyazo.com/1ed681213401db567007f99d2cd9a2e2)
-![c](https://gyazo.com/6fa8700a944b92ae0a3cbb65dc4fd9f7)
-![d](https://gyazo.com/856dcc31bc03b3340d90b11112ec5d5a)
-![e](https://gyazo.com/babe62527ee4a9702fed3fcc31a97015)
-![f](https://gyazo.com/913d2c20d6d4376b46d5076886c9792b)
-![g](https://gyazo.com/41207edfe3b317675881fc46023d73fe)
-![h](https://gyazo.com/b4e2aa5e1db287399c386db772f93631)
+すみません後日改修します　自分たちでも記録に残したいので
 
 # 5W1H
 ## What
