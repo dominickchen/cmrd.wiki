@@ -11,7 +11,7 @@
 *  [WaterHologram](https://github.com/dominickchen/cmrd/wiki/WaterHologram)
 *  [Multi-screen](https://github.com/dominickchen/cmrd/wiki/Multi-screen)
 *  [Unconvenience Products](https://github.com/dominickchen/cmrd/wiki/Unconvenience-Products)
-*  Campus Hack_Architecture
+*  [Campus Hack_Architecture](https://github.com/dominickchen/cmrd/wiki/Campus-Hack_Architecture)
 
 ### 展示デザイン
 *  
