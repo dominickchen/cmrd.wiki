@@ -1,1 +1,1 @@
-#Chopping Scope
+#ChoppingScope
