@@ -13,7 +13,7 @@
 *  [Unconvenience Products](https://github.com/dominickchen/cmrd/wiki/Unconvenience-Products)
 *  [Campus Hack_Architecture](https://github.com/dominickchen/cmrd/wiki/Campus-Hack_Architecture)
 *  [public_private:textile](https://github.com/dominickchen/cmrd/wiki/public_private:textile)
-*  [自動都市再編計画](*  [public_private:textile](https://github.com/dominickchen/cmrd/wiki/public_private:textile)
+*  [自動都市再編計画]()
 )
 
 
