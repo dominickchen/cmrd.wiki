@@ -32,3 +32,4 @@
 * [Maze Tissue](https://github.com/dominickchen/cmrd/wiki/Maze-Tissue)
 * [DASA PHONE](https://github.com/dominickchen/cmrd/wiki/DASA-PHONE)
 * [Remote Uncontroller](https://github.com/dominickchen/cmrd/wiki/Remote-Uncontroller)
+* [じゃあがりこ](https://github.com/dominickchen/cmrd/wiki/%E3%81%98%E3%82%83%E3%81%82%E3%81%8C%E3%82%8A%E3%81%93)
