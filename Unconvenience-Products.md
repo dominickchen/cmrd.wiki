@@ -33,3 +33,6 @@
 * [DASA PHONE](https://github.com/dominickchen/cmrd/wiki/DASA-PHONE)
 * [Remote Uncontroller](https://github.com/dominickchen/cmrd/wiki/Remote-Uncontroller)
 * [じゃあがりこ](https://github.com/dominickchen/cmrd/wiki/%E3%81%98%E3%82%83%E3%81%82%E3%81%8C%E3%82%8A%E3%81%93)
+
+### 展示方法
+机に並べておいてコンセプト説明後、実際に触ってもらうことでその使いにくさを体感してもらった。フライヤーはあえてフリー素材を使い通常の製品のステレオタイプなイメージを与えることで、この製品の使いにくさとのギャップを体感してもらいやすくした。
