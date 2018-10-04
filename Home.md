@@ -17,3 +17,5 @@ Hello! Welcome to the Creative Media R&D wiki!
 
 ## 大学院ゼミ活動
 * Extext（2017年秋期〜）
+
+[![Image from Gyazo](https://i.gyazo.com/ad15225dea26752543ab40507ab81ce3.jpg)](https://gyazo.com/ad15225dea26752543ab40507ab81ce3)
