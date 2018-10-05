@@ -3,6 +3,10 @@ Hello! Welcome to the Creative Media R&D wiki!
 主にクリエイティブ・メディアR&Dゼミの制作プロセスを記録していきます。
 先輩たちから後輩たちへ、成功も失敗も含めて、ノウハウと気付きを継承していきましょう。
 
+## 卒論
+
+* 小川恭平（多元文化論系５年、2018年8月卒業）「[縁起システム](https://github.com/dominickchen/cmrd/wiki/grad-ogawa-2018)」
+
 ## ゼミ全体活動
 
 * [Grayscale展　（2018年2月）](https://github.com/dominickchen/cmrd/wiki/exhibition:Grayscale)
