@@ -28,8 +28,4 @@
 展示方法としては、実際のテキスタイルを正方形の木枠に貼り付けたものと実際に服にアップデートした際のデモンストレーションとしてファッション雑誌を用いたコラージュを設置。
 
 ### Look
- ![あ](https://i.gyazo.com/ad15225dea26752543ab40507ab81ce3.jpg)
-![](https://i.gyazo.com/ad15225dea26752543ab40507ab81ce3.jpg)
-![あ](https://i.gyazo.com/ad15225dea26752543ab40507ab81ce3.jpg)
-
-[![Image from Gyazo](https://i.gyazo.com/cffc8b27a034c75eab7e2cbdd894b45e.png)](https://gyazo.com/cffc8b27a034c75eab7e2cbdd894b45e)
+ 
