@@ -9,10 +9,10 @@
 
 
 ## 作品リスト
-### Talk event
+### Talk event (2018.12.14)
 * Aging ー 伊藤亜紗×橋田朋子×ドミニクチェン
 
-### 1日目
+### 1日目  (2018.12.15)
 * Introduction-ありふれたaging-
 * Your Aging Box
 * 白いタオル
@@ -27,7 +27,7 @@
 * 棚ぼたデザイン
 * 利き発酵茶
 
-### 2日目 
+### 2日目 (2018.12.16)
 * Introduction-ありふれたaging-
 * Your Aging Box
 * 子供から大人にお下がりできる服
