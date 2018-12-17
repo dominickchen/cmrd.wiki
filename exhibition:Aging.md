@@ -29,7 +29,7 @@
 * Introduction-ありふれたaging-
 * Your Aging Box
 * 子供から大人にお下がりできる服
-* 千手観紋
+* [千手観紋](https://github.com/dominickchen/cmrd/wiki/千手観紋)
 * 自己犠牲絵画
 * tear layer
 * モノカタリ
