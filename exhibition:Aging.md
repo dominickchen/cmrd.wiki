@@ -18,7 +18,7 @@
 * 白いタオル
 * ノスタルジックガチャ
 * Homesick Mirror
-* umu
+* [umu](https://github.com/dominickchen/cmrd/wiki/umu)
 * おしゃべり図形譜
 * Memorygraph
 * 思い出を溶かす
