@@ -59,5 +59,5 @@
 * 会計
 
 ## みんなの感想
-* 感想(作品・役割など関わらずaging展で思ったこと)
+* [Aging展の感想](https://github.com/dominickchen/cmrd/wiki/Aging%E5%B1%95%E3%81%AE%E6%84%9F%E6%83%B3)(作品・役割など関わらずaging展で思ったこと)
 
