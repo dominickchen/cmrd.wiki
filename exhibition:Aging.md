@@ -23,7 +23,7 @@
 * Memorygraph
 * 思い出を溶かす
 * みえないきずあと
-* アンチわびさび
+* [アンチわびさび](https://github.com/dominickchen/cmrd/wiki/アンチわびさび)
 * 棚ぼたデザイン
 * 利き発酵茶
 
