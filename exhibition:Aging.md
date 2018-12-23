@@ -40,7 +40,7 @@
 * TV Karesansui
 * 氷時計
 * displage showcase
-* 摂食代謝ディスプレイ 
+* [摂食代謝ディスプレイ](https://github.com/dominickchen/cmrd/wiki/摂食代謝ディスプレイ)
 
 
 
