@@ -6,7 +6,7 @@ Hello! Welcome to the Creative Media R&D wiki!
 ## 卒論
 
 * 小川恭平（多元文化論系５年、2018年8月卒業）「[縁起システム](https://github.com/dominickchen/cmrd/wiki/grad-ogawa-2018)」<br>
-* 2018年度卒業論文(https://github.com/dominickchen/cmrd/wiki/grad-2018)」
+* 「2018年度卒業論文(https://github.com/dominickchen/cmrd/wiki/grad-2018)」
 
 
 ## ゼミ全体活動
