@@ -1,1 +1,1 @@
-CreativeMedia Research&Design
+・吉田園子｢卒業論文｣
