@@ -38,7 +38,7 @@
 * わかいことばのし
 * コトは生きている
 * [TV Karesansui](https://github.com/dominickchen/cmrd/wiki/TV-Karesansui)
-* 氷時計
+* [氷時計](https://github.com/dominickchen/cmrd/wiki/ice_timer)
 * displage showcase
 * [摂食代謝ディスプレイ](https://github.com/dominickchen/cmrd/wiki/摂食代謝ディスプレイ)
 
