@@ -59,7 +59,7 @@
 2. 砂嵐の映像を映したかったので、まずは砂嵐の映像を生成することに。作り方は以下を参照した。http://satoshithermophilus.hatenablog.com/entry/2017/06/26/232853
 
 * まずImageJ Fijiというソフトをインストール。インストールは以下から。https://fiji.sc
-* ImageJ Fijiを開く。「File」>「New」>「Text Window」の順に選択する。すると以下のような画面。
+* ImageJ Fijiを開く。メニューバーから「File」>「New」>「Text Window」の順に選択する。すると以下のような画面。メニューバーから「Language」>「Python」の順に選択する。
 
 ![](https://i.gyazo.com/eec064d197b38bf90e03595914de1cef.png)
 
@@ -98,6 +98,6 @@ for i in range(frame):
 
 imp = ImagePlus("randmovie", stack)
 imp.show()
-
+````
 
 ![](https://i.gyazo.com/fe454cf2128f96bc0db243df248892ca.png)
