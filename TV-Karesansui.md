@@ -63,7 +63,7 @@
 
 ![](https://i.gyazo.com/eec064d197b38bf90e03595914de1cef.png)
 
-* ここに以下のコードを貼り付ける。動画の縦横サイズは「width」と「height」に値を入れることで指定できる。フレームレートは「frame」に値を入れて指定する。
+* ここに以下のコードを貼り付ける。動画の縦横サイズは「width」と「height」に値を入れることで指定できる。生成する砂嵐画像の数（映像全体のフレーム数）は「frame」に値を入れて指定する。
 ````python
 import random
 from ij import ImagePlus, ImageStack
@@ -101,3 +101,7 @@ imp.show()
 ````
 
 ![](https://i.gyazo.com/fe454cf2128f96bc0db243df248892ca.png)
+
+* 「Run」をクリック。少し待つと以下のように砂嵐画像が生成される。メニューバーから「File」>「Save As」>「AVI」の順に選択。フレームレートを決めて「OK」をクリックすると書き出される。
+
+![](https://i.gyazo.com/8deca3d46a6eca167afaff1705444a7b.png)
