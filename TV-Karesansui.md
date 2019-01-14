@@ -132,3 +132,6 @@ https://github.com/dominickchen/cmrd/wiki/TV-Karesansui_Arduino-code
 
 ![](https://i.gyazo.com/c8a330dbb20c8386f9c5b7b4915fa03d.jpg)
 
+4. 紙で上のスケッチの模型を作ってみる。しかし実際に作ってみると、めちゃくちゃダサい...。デザインを練り直すことに。
+
+![](https://i.gyazo.com/1511e620e7deb064e171492ae0fade57.jpg)
