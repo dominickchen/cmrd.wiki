@@ -114,4 +114,4 @@ imp.show()
 3. まず以下のサイトを使って砂嵐の画像をコードに変換する。
 https://javl.github.io/image2cpp/
 
-![](https://i.gyazo.com/5c4997b0206e9229d5d6f85ccfe4226e.png)
+![](https://i.gyazo.com/5039a92a7cb0269d10149b0035b39020.png)
