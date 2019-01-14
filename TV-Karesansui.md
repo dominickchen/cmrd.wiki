@@ -54,4 +54,4 @@
 ## 4. Arduinoでディスプレイに映像を表示させる
 1. 2018年11月上旬：ドミニク先生にArduinoとOLEDディスプレイを借りる。
 
-![](https://i.gyazo.com/b1ca390108671ffdd8be8caa3d998d4d.jpg)
+![](https://i.gyazo.com/b5befa9fa4fd6c26061815cf058a7741.png)
