@@ -135,3 +135,9 @@ https://github.com/dominickchen/cmrd/wiki/TV-Karesansui_Arduino-code
 4. 紙で上のスケッチの模型を作ってみる。しかし実際に作ってみると、めちゃくちゃダサい...。デザインを練り直すことに。
 
 ![](https://i.gyazo.com/1511e620e7deb064e171492ae0fade57.jpg)
+
+5. いろいろ考えた末に、白砂敷のデザインは下のような形に決定する。左から右に向かって振幅が徐々に小さくなる波形、それを圧縮したような形。最も単純な形態こそが最も美しいと考えた。モダニズム！
+
+![](https://i.gyazo.com/8e7ef81a2c2945799a0be54e341b573f.jpg)
+
+## 7. Raspberry Piを使う
