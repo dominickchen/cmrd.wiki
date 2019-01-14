@@ -117,7 +117,7 @@ https://javl.github.io/image2cpp/
 ![](https://i.gyazo.com/5039a92a7cb0269d10149b0035b39020.png)
 
 4. Arduinoのコードを書く。コードは以下。
-https://github.com/dominickchen/cmrd/wiki/TV-Karesansui_Arduino code
+https://github.com/dominickchen/cmrd/wiki/TV-Karesansui_Arduino-code
 
 5. ディスプレイに砂嵐を表示させてみる。砂嵐の画像は綺麗に表示されたが、画面の切り替わりが遅くて映像には見えない。うーん...。
 
