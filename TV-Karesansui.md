@@ -56,4 +56,8 @@
 
 ![](https://i.gyazo.com/b5befa9fa4fd6c26061815cf058a7741.png)
 
-2. 砂嵐の映像を映したかったので、まずは砂嵐の映像を生成することに。作り方は以下を参照。http://satoshithermophilus.hatenablog.com/entry/2017/06/26/232853
+2. 砂嵐の映像を映したかったので、まずは砂嵐の映像を生成することに。作り方は以下を参照した。http://satoshithermophilus.hatenablog.com/entry/2017/06/26/232853
+
+* まずImageJ Fijiというソフトをインストール。インストールは以下から。https://fiji.sc
+* ImageJ Fijiを開く。「File」>「New」>「Text Window」の順に選択する。すると以下のような画面。
+![](https://i.gyazo.com/eec064d197b38bf90e03595914de1cef.png)
