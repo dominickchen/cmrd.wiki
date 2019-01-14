@@ -109,7 +109,7 @@ imp.show()
 ![](https://i.gyazo.com/8deca3d46a6eca167afaff1705444a7b.png)
 
 ## 5. Arduinoでディスプレイに映像を表示させる
-1. Arduinoで映像ファイルを再生させる方法を探すも見つからず。
+1. 2018年11月中旬：Arduinoで映像ファイルを再生させる方法を探すも見つからず。
 2. 仕方がないので砂嵐の画像を順番に表示させることで映像っぽく見せることに。
 3. まず以下のサイトを使って砂嵐の画像をコードに変換する。変換する際に「Draw mode」を「Horizontal」と「Vertical」のどちらか一方から選ぶようになっているので、選択を間違えないように注意。もしも変換した画像が乱れていた場合は、選択を変更して再度変換するとよい。
 https://javl.github.io/image2cpp/
@@ -124,3 +124,5 @@ https://github.com/dominickchen/cmrd/wiki/TV-Karesansui_Arduino-code
 ![](https://i.gyazo.com/b29452abeeff58a8a2b2e9634b370ed3.png)
 
 ## 6. 「TV Karesansui」の設計（つづき）
+1. 2018年11月中旬：ドミニクゼミと橋田研の合同講評会。橋田先生から「枯山水は水を表現した結果あの形になっている。それに対して《TV Karesansui》はアナログテレビ放送を表現したもの。であれば、龍安寺の形を模すのではなく、きちんとアナログテレビ放送を表現した形をデザインすべき」というアドバイスをいただく。確かに。
+
