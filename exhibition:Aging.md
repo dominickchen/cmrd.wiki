@@ -19,7 +19,7 @@
 * ノスタルジックガチャ
 * Homesick Mirror
 * [umu](https://github.com/dominickchen/cmrd/wiki/umu)
-* おしゃべり図形譜
+* [おしゃべり図形譜](https://github.com/dominickchen/cmrd/wiki/おしゃべり図形譜)
 * Memorygraph
 * 思い出を溶かす
 * みえないきずあと
