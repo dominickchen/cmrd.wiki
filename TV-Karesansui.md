@@ -60,4 +60,41 @@
 
 * まずImageJ Fijiというソフトをインストール。インストールは以下から。https://fiji.sc
 * ImageJ Fijiを開く。「File」>「New」>「Text Window」の順に選択する。すると以下のような画面。
+
 ![](https://i.gyazo.com/eec064d197b38bf90e03595914de1cef.png)
+
+* ここに以下のコードを貼り付ける。動画の縦横サイズは「width」と「height」に値を入れることで指定できる。フレームレートは「frame」に値を入れて指定する。
+````python
+import random
+from ij import ImagePlus, ImageStack
+from ij.process import ByteProcessor
+
+
+def IntByteConverter(inputnumber):
+    if inputnumber <= 127:
+        return inputnumber
+
+    else:
+        return -(256 - inputnumber)
+
+
+def randImageBP(width, height):
+    image_values = []
+    for i in range(width):
+        for j in range(height):
+            image_values.append(IntByteConverter(random.randrange(0, 256, 1)))
+
+    bp = ByteProcessor(width, height, image_values)
+
+    return bp
+
+
+width = 100
+height = 100
+frame = 30
+stack = ImageStack(width, height)
+for i in range(frame):
+    stack.addSlice(randImageBP(width, height))
+
+imp = ImagePlus("randmovie", stack)
+imp.show()
