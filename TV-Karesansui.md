@@ -98,3 +98,6 @@ for i in range(frame):
 
 imp = ImagePlus("randmovie", stack)
 imp.show()
+
+
+![](https://i.gyazo.com/fe454cf2128f96bc0db243df248892ca.png)
