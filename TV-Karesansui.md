@@ -189,3 +189,12 @@ $ omxplayer --no-osd --refresh --loop ファイル名.mp4
 ![](https://i.gyazo.com/832eb50fa3f510486814b1c0fc647595.jpg)
 
 2. 3mm厚のアクリル板を購入する。[東急ハンズ新宿店](https://shinjuku.tokyu-hands.co.jp)で購入。東急ハンズ新宿店は品揃えが豊富で、材料等を購入するのに便利。
+
+3. ドミニク先生が購入されたレーザーカッターでアクリル板を切断する。まずはAdobe Illustrator CCで図面を描く。
+
+![](https://i.gyazo.com/703100080f1a5f7e980606161f844ae9.png)
+
+図面を描いたら、メニューバーから「ファイル」>「書き出し」>「書き出し形式」の順に選択。ファイル形式はSVGを選択。書き出す。
+
+![](https://i.gyazo.com/71b3a38ccb6699ecf3c6594be802b062.png)
+
