@@ -169,3 +169,17 @@ https://www.onlinevideoconverter.com/ja/media-converter
 ![](https://i.gyazo.com/aba5051a1280351b99ebe03a416d2335.png)
 
 ## 9. 作った映像をRaspberry Piで再生する。
+1. Raspberry Piに作ったMP4ファイルを保存。
+2. Raspberry PiでMP4ファイルをループ再生するには以下のコマンドを実行する。
+* まずMP4ファイルが保存されているフォルダに移動するために以下のコマンドを実行。
+
+`
+$ cd フォルダ名
+`
+
+* 次にMP4ファイルを再生するために以下のコマンドを実行。するとループ再生が始まる。
+
+`
+$ omxplayer --no-osd --refresh --loop ファイル名.mp4
+`
+
