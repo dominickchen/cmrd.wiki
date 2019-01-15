@@ -163,3 +163,5 @@ https://www.onlinevideoconverter.com/ja/media-converter
 ②信号映像（画面はこのまま動かない）
 
 ![](https://i.gyazo.com/aba5051a1280351b99ebe03a416d2335.png)
+
+## 9. 作った映像をRaspberry Piで再生する。
