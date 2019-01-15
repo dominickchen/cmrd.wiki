@@ -31,7 +31,7 @@ VRやARなど、リアルとバーチャルの境界を曖昧なものにする�
 ### 11月上旬～12月上旬：ゲーム制作（後半）、電子工作
 ・「左クリックをすると、1秒間インテリア植物が左右に揺れる」という出力のやり方が分からなかったため、先生にアドバイスを貰った。<br/>
 ・同時に「もっとゲーム要素を加えないとゲームとはいえない」というフィードバックもいただいたため、「3日間ゲームを起動しないと画面が暗転し、操作できなくなってしまう（植物の死）」というゲームオーバーを追加した。<br/>
-参考：[Unity Answers](https://answers.unity.com/index.html)/[Unityでゲームの停止時間を取得する](http://smartgames.hatenablog.com/entry/2016/04/12/231948)/[Unity3D:一定時間マウス操作が無いと動き出す](http://narudesign.com/devlog/unity-auto-rotate/)<br/>
+参考：[Unity Answers](https://answers.unity.com/index.html)/[Unityでゲームの停止時間を取得する](http://smartgames.hatenablog.com/entry/2016/04/12/231948)/[Unity3D:一定時間マウス操作が無いと動き出す](http://narudesign.com/devlog/unity-auto-rotate/)/[Unityでフェードイン／フェードアウトを実装する方法](https://tama-lab.net/2017/07/unity%E3%81%A7%E3%83%95%E3%82%A7%E3%83%BC%E3%83%89%E3%82%A4%E3%83%B3%EF%BC%8F%E3%83%95%E3%82%A7%E3%83%BC%E3%83%89%E3%82%A2%E3%82%A6%E3%83%88%E3%82%92%E5%AE%9F%E8%A3%85%E3%81%99%E3%82%8B%E6%96%B9/)<br/>
 <br/>
 ・アドバイスを踏まえ、Arduino unoと[マイクロサーボ9g SG－90](http://akizukidenshi.com/catalog/g/gM-08761/)を購入。<br/>
 ・UnityとArduinoを連携させるアセットUNIDUINOを買うも、バージョンに対応していなかったため、[UDUINO](https://assetstore.unity.com/packages/tools/input-management/uduino-arduino-and-unity-communication-simple-fast-and-stable-78402)という別のアセットを購入。手順に従い連携させた。<br/>
