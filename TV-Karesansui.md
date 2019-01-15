@@ -152,3 +152,11 @@ http://ykubot.com/2017/01/17/raspberry-pi-3-initialize/
 ## 8. 映像を作る
 1. ImageJ Fijiで作った砂嵐動画はAVIファイルなので、Adobe Premiere CCでは編集できない。なので、AVIからMP4に変換する。変換には以下のサイトを使用。
 https://www.onlinevideoconverter.com/ja/media-converter
+
+2. 重森三玲が『枯山水』のなかで、枯山水とは「複雑性」と「統一性」の綜合であるという旨のことを書いている。ここで複雑性とは、言い換えればランダム性のことである。《TV Karesansui》においては、すでに形の面ではモダニズム的統一が与えられていたから、ディスプレイに表示させる映像には複雑性＝ランダム性を与えようと考えた。いろいろ考えて、
+
+
+
+![](https://i.gyazo.com/7583c4326e21ddaa347348ceb8f84970.png)
+
+![](https://i.gyazo.com/aba5051a1280351b99ebe03a416d2335.png)
