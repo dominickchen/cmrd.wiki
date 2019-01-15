@@ -141,3 +141,13 @@ https://github.com/dominickchen/cmrd/wiki/TV-Karesansui_Arduino-code
 ![](https://i.gyazo.com/8e7ef81a2c2945799a0be54e341b573f.jpg)
 
 ## 7. Raspberry Piを使う
+1. Arduinoで映像ファイルを再生するのは難しいと判断し、ドミニク先生に相談する。Raspberry Piを使用することを提案される。そこでRaspberry Piを使用することに。
+
+2. まずはRaspberry PiにSambaをインストール。やり方は以下を参照。
+http://d-hanamaru.jp/2017/04/23/post-4323/
+
+3. つぎにPCからRaspberry Piを操作するためにSSH接続を行う。やり方は以下を参照。
+http://ykubot.com/2017/01/17/raspberry-pi-3-initialize/
+
+## 8. 映像を作る
+
