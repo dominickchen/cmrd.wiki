@@ -25,7 +25,7 @@
 * みえないきずあと
 * [アンチわびさび](https://github.com/dominickchen/cmrd/wiki/アンチわびさび)
 * 棚ぼたデザイン
-* 利き発酵茶
+* [利き発酵茶](https://github.com/dominickchen/cmrd/wiki/利き発酵茶)
 
 ### 2日目 (2018.12.16)
 * Introduction-ありふれたaging-
