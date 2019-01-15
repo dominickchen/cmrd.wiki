@@ -71,6 +71,7 @@ Twitterアカウントのつぶやきを分析・保存するwebサービス
 ## 【今後の展望】
 *  より具体的に知識がないと分かったので、Web　Devに再入門（すでにした）
 * サーバー上で動くようにする
+* マッピングのリベンジがしたい
 
 # 後輩のためのリソース
 * [Progateの動くTwittercloneソース](https://github.com/mamimmm/twitter_clone)  
