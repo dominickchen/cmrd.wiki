@@ -188,4 +188,4 @@ $ omxplayer --no-osd --refresh --loop ファイル名.mp4
 
 ![](https://i.gyazo.com/832eb50fa3f510486814b1c0fc647595.jpg)
 
-2. 3mm厚のアクリル板を購入する。[東急ハンズ新宿店](https://shinjuku.tokyu-hands.co.jp)で購入。東急ハンズ新宿店は品揃えが豊富で、材料等を購入するのに便利で良い。
+2. 3mm厚のアクリル板を購入する。[東急ハンズ新宿店](https://shinjuku.tokyu-hands.co.jp)で購入。東急ハンズ新宿店は品揃えが豊富で、材料等を購入するのに便利。
