@@ -15,7 +15,7 @@
 
 
 ## Why
-* 
+* _coming soon!_
 
 
 
@@ -29,4 +29,4 @@
 ### [７.執筆・まとめ](https://github.com/dominickchen/cmrd/wiki/吉田櫻子/執筆・まとめ)
 
 ## 【今後の展望】
-* 
+* _coming soon!_
