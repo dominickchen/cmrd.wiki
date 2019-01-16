@@ -13,7 +13,7 @@
 * Aging ー 伊藤亜紗×橋田朋子×ドミニクチェン
 
 ### 1日目  (2018.12.15)
-* Introduction-ありふれたaging-(https://github.com/dominickchen/cmrd/wiki/写真展示)
+* [Introduction-ありふれたaging-](https://github.com/dominickchen/cmrd/wiki/写真展示)
 * Your Aging Box
 * 白いタオル
 * ノスタルジックガチャ
@@ -28,7 +28,7 @@
 * [利き発酵茶](https://github.com/dominickchen/cmrd/wiki/利き発酵茶)
 
 ### 2日目 (2018.12.16)
-* Introduction-ありふれたaging-(https://github.com/dominickchen/cmrd/wiki/写真展示)
+* [Introduction-ありふれたaging-](https://github.com/dominickchen/cmrd/wiki/写真展示)
 * Your Aging Box
 * [子供から大人にお下がりできる服](https://github.com/dominickchen/cmrd/wiki/子供から大人にお下がりできる服)
 * [千手観紋](https://github.com/dominickchen/cmrd/wiki/千手観紋)
