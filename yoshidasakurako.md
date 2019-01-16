@@ -20,13 +20,13 @@
 
 
 ## How
-### 1.文献検索・リサーチ
-### ２.アンケート集計
-### ３.プロトタイプ作成
-### ４.研究
-### ５.設計
-### ６.実験
-### ７.執筆・まとめ
+### [1.文献検索・リサーチ](https://github.com/dominickchen/cmrd/wiki/吉田櫻子/文献検索・リサーチ)
+### [２.アンケート集計](https://github.com/dominickchen/cmrd/wiki/吉田櫻子/アンケート集計)
+### [３.プロトタイプ作成](https://github.com/dominickchen/cmrd/wiki/吉田櫻子/プロトタイプ作成)
+### [４.研究](https://github.com/dominickchen/cmrd/wiki/吉田櫻子/研究)
+### [５.設計](https://github.com/dominickchen/cmrd/wiki/吉田櫻子/設計)
+### [６.実験](https://github.com/dominickchen/cmrd/wiki/吉田櫻子/実験)
+### [７.執筆・まとめ](https://github.com/dominickchen/cmrd/wiki/吉田櫻子/執筆・まとめ)
 
 ## 【今後の展望】
 * 
