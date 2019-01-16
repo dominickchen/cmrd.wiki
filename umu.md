@@ -28,9 +28,9 @@
 <br>ログはこちら
 [細胞ぷちぷち（のちのumu）第1回 mtg ログ](https://docs.google.com/document/d/1vYiEomc7UNWKX5cFmTh-YMmmE9JldFPtc4gDkNhBUII/edit?usp=sharing)
 
-### 9/24 第2回ミーティング@10°カフェ
- * 新たな方向性の決定
-　   *   初期案がデータ集めに難航したため、別の案に変更することに。
+### 9/24 第2回ミーティング@10°カフェ  
+ *  新たな方向性の決定
+    *  初期案がデータ集めに難航したため、別の案に変更することに。
 ### 10/6 第3回ミーティング@w-sapace
  * 役割の分担（後々結構変わる）
 <br>・音の収集:小田くん
@@ -70,7 +70,7 @@
 Processing抜きで展示することに。
 ### 12/15 本番！
 たくさんの方が来てくれた。詳しくは以下のフィードバック参照
-![Image from Gyazo](.png)
+<br>![Image from Gyazo](https://gyazo.com/d41f960b66a42dc66e7ec4bf1115f41d.png)
 ## 作り方
 ### 必要なもの
 * [Arduino](https://www.arduino.cc/)が使えるパソコン ×1
@@ -107,7 +107,7 @@ cdsセンサーで光量を計測→一定数以上なら振動する、それ�
 * GND、CDSセル（−)
 ### 外装
 3Dプリンターで印刷。データは以下の通り
-###その他周辺物
+### その他周辺物
 *　カーテン
 <br>オーガンジーをミシンで加工
 *　同意書
@@ -124,11 +124,13 @@ cdsセンサーで光量を計測→一定数以上なら振動する、それ�
 データを別のファイルに置き換えれば大丈夫、との話を聞き挑戦したものの、やはり心音のテキストデータは大きすぎたのでコンパイルが終わらず断念。1秒の心音をdelayで速度変化をつけて再生することにした。
 ### 3Dプリンターでミスプリント連発
 <br>一度停止してやり直したあと、そのままやると設定がずれているのでこんなことに。
-![Image from Gyazo](.png)
+<br>![Image from Gyazo](https://gyazo.com/cebc9fa0bde629360268e380b24ec302.png)
 <br>きちんとリセットし直してから印刷し直すことで解決
+<br>![Image from Gyazo](https://gyazo.com/d2489f5afde6d661581351eba2704542.png)
+<br>![Image from Gyazo](https://gyazo.com/b526bc9d6a388d490e67c93c3f5d4e4b.png)
 ### カーテンの支柱危険問題
 <br>木造で支柱を作ろうとしたがグラグラ...
-![Image from Gyazo](.png)
+<br>![Image from Gyazo](https://gyazo.com/e12ca7980c866a9e152815ba9c2f5204.png)
 <br>安全面を考慮して橋田研から安全に使える支柱を借りることで解決
 ### 連携できなかったprocessingのコード
 <br>連携まであと一歩及ばず...
