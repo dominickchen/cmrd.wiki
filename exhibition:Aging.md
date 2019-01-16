@@ -21,7 +21,7 @@
 * [umu](https://github.com/dominickchen/cmrd/wiki/umu)
 * [おしゃべり図形譜](https://github.com/dominickchen/cmrd/wiki/おしゃべり図形譜)
 * Memorygraph
-* 思い出を溶かす
+* [思い出を溶かす](https://github.com/dominickchen/cmrd/wiki/思い出を溶かす)
 * みえないきずあと
 * [アンチわびさび](https://github.com/dominickchen/cmrd/wiki/アンチわびさび)
 * 棚ぼたデザイン
