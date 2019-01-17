@@ -153,6 +153,27 @@ Kotlinで制作するにあたって参考にした書籍は[『はじめてのA
 これでこのような画面ができる<br/>
 ![メイン画面画像](https://i.gyazo.com/9ecf92ceaf836523ac23e13c667aae9f.png)
 
+補足として「しぼうちゃんの体重」などの周りを囲み角丸はコードで別にカスタマイズしており、上記コードだと@drawable/flame_styleにあたる。参考までにそのコードも記載する。
+
+```xml:flame_style.xml
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+       android:shape="rectangle">
+
+    <!-- 背景色 -->
+    <solid android:color="#ffffff" />
+
+    <!-- 角の丸み -->
+    <corners android:radius="6dp" />
+
+    <!-- 枠線 width:線の幅、color:線の色 -->
+    <stroke
+            android:width="2dp"
+            android:color="#753524" />
+
+</shape>
+```
+
 
 # 反省
 ## 【工夫した点】
