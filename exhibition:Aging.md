@@ -14,7 +14,7 @@
 
 ### 1日目  (2018.12.15)
 * [Introduction-ありふれたaging-](https://github.com/dominickchen/cmrd/wiki/写真展示)
-* Your Aging Box
+* [Your Aging Box](https://github.com/dominickchen/cmrd/wiki/Your-Aging-Box)
 * 白いタオル
 * ノスタルジックガチャ
 * [Homesick Mirror](https://github.com/dominickchen/cmrd/wiki/Homesick-Mirror)
@@ -29,7 +29,7 @@
 
 ### 2日目 (2018.12.16)
 * [Introduction-ありふれたaging-](https://github.com/dominickchen/cmrd/wiki/写真展示)
-* Your Aging Box
+* [Your Aging Box](https://github.com/dominickchen/cmrd/wiki/Your-Aging-Box)
 * [子供から大人にお下がりできる服](https://github.com/dominickchen/cmrd/wiki/子供から大人にお下がりできる服)
 * [千手観紋](https://github.com/dominickchen/cmrd/wiki/千手観紋)
 * 自己犠牲絵画
