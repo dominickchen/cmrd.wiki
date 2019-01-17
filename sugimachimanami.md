@@ -86,6 +86,7 @@ Kotlinで制作するにあたって参考にした書籍は[『はじめてのA
         android:layout_height="match_parent"
         tools:context=".MainActivity">
 
+ <!-- 背景 -->
     <ImageView
             android:layout_width="900dp"
             android:layout_height="644dp" app:srcCompat="@drawable/back"
@@ -94,6 +95,7 @@ Kotlinで制作するにあたって参考にした書籍は[『はじめてのA
             android:id="@+id/backImage" android:layout_marginTop="8dp"
             app:layout_constraintVertical_bias="0.751" app:layout_constraintHorizontal_bias="0.1"
             android:scaleType="fitCenter"/>
+ <!-- がまんボタン -->
     <Button
             android:layout_width="383dp"
             android:layout_height="83dp" app:layout_constraintStart_toStartOf="parent"
@@ -101,6 +103,7 @@ Kotlinで制作するにあたって参考にした書籍は[『はじめてのA
             android:id="@+id/gaman" android:text="@string/gaman"
             style="@style/Widget.AppCompat.Button.Colored" app:layout_constraintHorizontal_bias="0.51"
             android:textStyle="bold" android:textAllCaps="true" android:textSize="30sp"/>
+ <!-- しぼうちゃん画像 -->
     <ImageView
             app:srcCompat="@drawable/shibou"
             app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent"
@@ -109,7 +112,7 @@ Kotlinで制作するにあたって参考にした書籍は[『はじめてのA
             android:layout_width="200px" android:layout_height="200px"/>
 
 
-
+ <!-- 総がまんカロリー表示 -->
     <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -126,6 +129,7 @@ Kotlinで制作するにあたって参考にした書籍は[『はじめてのA
             android:paddingLeft="8dp"
             android:paddingRight="8dp"
             android:paddingTop="8dp" tools:text='"総がまんカロリー\n %1d kcal"'/>
+ <!-- しぼうちゃんの体重表示 -->
     <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -139,6 +143,7 @@ Kotlinで制作するにあたって参考にした書籍は[『はじめてのA
             android:paddingLeft="8dp"
             android:paddingRight="8dp"
             android:paddingTop="8dp" app:layout_constraintHorizontal_bias="1.0" tools:text='"しぼうちゃんの体重\n %1d kg"'/>
+ <!-- リセットボタン -->
     <Button
             android:text="リセット"
             android:layout_width="wrap_content"
@@ -174,8 +179,240 @@ Kotlinで制作するにあたって参考にした書籍は[『はじめてのA
 </shape>
 ```
 
+・メイン画面機能コード
+
+```Kotlin:main_Activity.kt
+//機能インポート部分
+package com.creativemediard.tsumoridiet
+
+import android.content.Context
+import android.content.Intent
+import android.graphics.Matrix
+import android.os.Bundle
+import android.preference.PreferenceManager
+import android.support.constraint.ConstraintSet
+import android.support.v7.app.AppCompatActivity
+import android.view.View
+import kotlinx.android.synthetic.main.activity_main.*
+import org.jetbrains.anko.*
 
 
+class MainActivity : AppCompatActivity() {
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_main)
+
+//レイアウト干渉宣言
+        val constraintSet = ConstraintSet()
+        constraintSet.clone(constraintLayout)
+
+
+//設定受け渡し
+        val pref = PreferenceManager.getDefaultSharedPreferences(this)
+        val editor = pref.edit()
+//変数/定数定義設定部分
+        val kcalorie = intent.getIntExtra("CALORIE",0)
+        saveCalorie(kcalorie)
+
+
+        val allCalorie = pref.getInt("ALL_CALORIE", 0)
+        var plusWeight = pref.getInt("PLUS", 0)
+        var allWeight = pref.getInt("ALL_WEIGHT", 0)
+        var resize = pref.getInt("RESIZE",0)
+        var shibouSize = pref.getInt("SIZE", 200)
+
+
+//ボタン遷移設定
+        gaman.setOnClickListener{ onGamanTapped(it)}
+
+        reset.setOnClickListener{(resetTapped(it))}
+
+//70Kcalごとに10ｇ増える設定
+        if( plusWeight >= 70){
+            while (plusWeight >= 70 ){
+                allWeight += 10
+                resize += 10
+                plusWeight -= 70
+
+                editor.putInt("PLUS", plusWeight)
+                    .putInt("ALL_WEIGHT",allWeight)
+                    .putInt("RESIZE", resize)
+                    .apply()
+
+            }
+        }
+
+//設定保存
+        saveWeight(allWeight)
+
+
+//100gごとにしぼうちゃんをリサイズする設定
+        if (resize >= 100){
+
+            shibouSize += 50
+
+           constraintSet.constrainHeight(R.id.shibou, shibouSize)
+            constraintSet.constrainWidth(R.id.shibou,shibouSize)
+            constraintSet.applyTo(constraintLayout)
+
+            resize -= 100
+
+            editor.putInt("RESIZE", resize)
+                .putInt("SIZE", shibouSize)
+                .apply()
+        }else{
+            constraintSet.constrainHeight(R.id.shibou, shibouSize)
+            constraintSet.constrainWidth(R.id.shibou,shibouSize)
+            constraintSet.applyTo(constraintLayout)
+        }
+
+//レイアウトの数値表示部分に変数数値を入れ込む設定
+        calorie.text = "総がまんカロリー\n %1d kcal".format(allCalorie)
+        weight.text = "しぼうちゃんの体重\n %1d g".format(allWeight)
+
+
+    }
+//がまんボタン設定
+    fun onGamanTapped(view: View?){
+//食選択画面にここで遷移
+        val intent = Intent(this, Food::class.java)
+        startActivity(intent)
+    }
+//リセットボタン設定 
+    fun resetTapped(view: View?){
+        val pref = PreferenceManager.getDefaultSharedPreferences(this)
+
+        val editor = pref.edit()
+        editor.putInt("ALL_CALORIE", 0)
+            .putInt("PLUS", 0)
+            .putInt("ALL_WEIGHT", 0)
+            .putInt("RESIZE",0)
+            .putInt("SIZE",200)
+            .apply()
+
+        val intent = Intent(this, MainActivity::class.java)
+        startActivity(intent)
+    }
+
+//数値保存キー設定
+    private fun saveCalorie(kcalorie: Int) {
+        val pref = PreferenceManager.getDefaultSharedPreferences(this)
+        val allCalorie = pref.getInt("ALL_CALORIE", 0)
+        val plusWeight = pref.getInt("PLUS", 0)
+        val shibouSize = pref.getInt("SIZE",200)
+
+        val editor = pref.edit()
+        editor.putInt("ALL_CALORIE", allCalorie + kcalorie)
+            .putInt("PLUS", plusWeight + kcalorie)
+            .putInt("SIZE", shibouSize)
+            .apply()
+    }
+
+    private fun saveWeight (allWeight: Int) {
+        val pref = PreferenceManager.getDefaultSharedPreferences(this)
+        val allWeight = pref.getInt("ALL_WEIGHT", 0)
+        val resize = pref.getInt("RESIZE", 0)
+
+
+        val editor = pref.edit()
+        editor.putInt("ALL_WEIGHT", allWeight)
+            .putInt("RESIZE", resize)
+            .apply()
+    }
+}
+
+```
+
+
+がまんボタンを押すと食選択画面（以下画像）に遷移<br/>
+![食選択画面](https://i.gyazo.com/2217a35b05ea514a1300ebe18be86db8.png)
+
+・食選択画面の設定コードは以下
+```Kotlin:Food.kt
+//インポート部分
+package com.creativemediard.tsumoridiet
+
+import android.content.Intent
+import android.support.v7.app.AppCompatActivity
+import android.os.Bundle
+import android.view.View
+import kotlinx.android.synthetic.main.activity_food.*
+
+class Food : AppCompatActivity() {
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_food)
+
+
+//それぞれの食品タップ後の動作設定
+        ramen.setOnClickListener { onFoodTapped(it) }
+        pan.setOnClickListener { onFoodTapped(it) }
+        potechi.setOnClickListener { onFoodTapped(it) }
+        cake.setOnClickListener { onFoodTapped(it) }
+        choko.setOnClickListener { onFoodTapped(it) }
+        karaage.setOnClickListener { onFoodTapped(it) }
+        juice.setOnClickListener { onFoodTapped(it) }
+        ice.setOnClickListener { onFoodTapped(it) }
+        beer.setOnClickListener { onFoodTapped(it) }
+//戻るボタン設定
+        back.setOnClickListener { onBackTapped(it) }
+
+    }
+//それぞれの食品にカロリー数値を設定、キーに情報伝達設定及び遷移設定
+    fun onFoodTapped(view: View?){
+        val intent = Intent(this, MainActivity::class.java)
+        val calorie = when(view?.id){
+            R.id.ramen -> {
+                350
+            }
+            R.id.pan -> {
+                400
+            }
+            R.id.karaage -> {
+               300
+            }
+            R.id.cake -> {
+               300
+            }
+            R.id.choko -> {
+               100
+            }
+            R.id.potechi -> {
+               500
+            }
+            R.id.ice -> {
+               250
+            }
+            R.id.juice -> {
+              200
+            }
+            R.id.beer -> {
+              150
+            }
+            else -> {
+                0
+            }
+        }
+        intent.putExtra("CALORIE", calorie)
+        intent.putExtra("FOOD", view?.id)
+        startActivity(intent)
+    }
+//戻るボタン押した際の遷移設定
+    fun onBackTapped(view: View?){
+        val intent = Intent(this, MainActivity::class.java)
+        startActivity(intent)
+    }
+}
+
+
+```
+
+### 12月初週：実験
+12月6日～9日：Android端末を所有する女性二人にプレ（しぼうちゃん成長機能なし）を使用してもらった<br/>
+12月9日～12日：完成版（しぼうちゃん成長機能あり）を自身で3日間使用
 # 反省
 ## 【工夫した点】
 *  
