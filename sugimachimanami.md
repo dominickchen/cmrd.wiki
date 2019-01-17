@@ -151,7 +151,7 @@ Kotlinで制作するにあたって参考にした書籍は[『はじめてのA
 ```
 
 これでこのような画面ができる<br/>
-![メイン画面画像](https://gyazo.com/9ecf92ceaf836523ac23e13c667aae9f)
+![メイン画面画像](https://i.gyazo.com/9ecf92ceaf836523ac23e13c667aae9f.png)
 
 
 # 反省
