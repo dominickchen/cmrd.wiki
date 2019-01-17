@@ -27,6 +27,7 @@
  3. Adobe Creative CloudのPremire Proを使って動画編集。（動画元は、日本中央競馬会のYoutubeオフィシャルサイトの動画を使用。）
   
  [![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/3LRasiJj1Vs/0.jpg)](http://www.youtube.com/watch?v=3LRasiJj1Vs)
+ （元動画）
 
  ![](https://i.gyazo.com/2bc67c64559563fac51ec7f5eff7aa30.png)
   ①コース紹介：初心者でも馬たちがどんなコースを走っているか分かるように
