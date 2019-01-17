@@ -104,6 +104,7 @@ cdsセンサーで光量を計測→一定数以上なら振動する、それ�
 * [【Arduino】WAVまたはMP3ファイルを再生する](http://nn-hokuson.hatenablog.com/entry/2017/09/01/092945)
 * [Prototyping Lab 第2版 ――「作りながら考える」ためのArduino実践レシピ](https://www.oreilly.co.jp/books/9784873117898/)p357-
 #### 本番で使ったArduinoのスケッチ
+ [umu Arduino スケッチ](https://github.com/kahokurimoto/umu-Arduino)
 #### Arduinoの配線(Arduino unoの番号、繋がっているもの)
 * 3、バイブロトランスデューサー（+）
 * GND、バイブロトランスデューサー（−）
