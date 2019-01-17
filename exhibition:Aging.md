@@ -17,7 +17,7 @@
 * Your Aging Box
 * 白いタオル
 * ノスタルジックガチャ
-* Homesick Mirror
+* [Homesick Mirror](https://github.com/dominickchen/cmrd/wiki/Homesick-Mirror)
 * [umu](https://github.com/dominickchen/cmrd/wiki/umu)
 * [おしゃべり図形譜](https://github.com/dominickchen/cmrd/wiki/おしゃべり図形譜)
 * Memorygraph
