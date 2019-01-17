@@ -1,4 +1,4 @@
-### 執筆 藤原奏人（ドミゼミB3）
+執筆 藤原奏人（ドミゼミB3）
 
 # What
 <a href="https://gyazo.com/c861e02a5e1da0df5144c1b5210939f1"><img src="https://i.gyazo.com/c861e02a5e1da0df5144c1b5210939f1.jpg" alt="Image from Gyazo" width="4126"/></a>
