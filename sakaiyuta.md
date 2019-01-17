@@ -24,16 +24,22 @@
  3. Adobe Creative CloudのPremire Proを使って動画編集。（動画元は、日本中央競馬会のYoutubeオフィシャルサイトの動画を使用。）
  ![](https://i.gyazo.com/2bc67c64559563fac51ec7f5eff7aa30.png)
   ①コース紹介
+
  ![](https://i.gyazo.com/682eea1b54d3f2dcf2614f26874a38b1.png)
   ②有力馬紹介
+
  ![](https://i.gyazo.com/96fd28ea1b65e5066b1fd12282e974a3.png)
   ③レース解説
+
  ![](https://i.gyazo.com/c02873c3c46a5445fa2c18078703612e.png)
 　④残りメートル数
+
  ![](https://i.gyazo.com/9ecc9e055886fadbb4935b8b57c69407.png)
 　⑤名前表示
+
  ![](https://i.gyazo.com/04af34a9c731e52e8ba4171936aadc75.png)
 　⑥豆知識
+
  ![](https://i.gyazo.com/1f80ce5ef77b0e7d44ec127bbab3273c.png)
   ⑦馬目線カメラ
  
