@@ -1,6 +1,6 @@
 ## Who
 　酒井優太（4年）
-
+<iframe width="560" height="315" src="https://www.youtube.com/embed/3LRasiJj1Vs" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 ## Where 
  自宅、共通室（36号館382号室）
 
@@ -25,8 +25,6 @@
  1. 現在の競馬中継を見て、よい点、悪い点を出す。
  2. まずはスケッチブックに動画の絵コンテを書く。
  3. Adobe Creative CloudのPremire Proを使って動画編集。（動画元は、日本中央競馬会のYoutubeオフィシャルサイトの動画を使用。）
-　
-<iframe width="877" height="493" src="https://www.youtube.com/embed/3LRasiJj1Vs" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 
  ![](https://i.gyazo.com/2bc67c64559563fac51ec7f5eff7aa30.png)
