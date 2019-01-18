@@ -1,6 +1,6 @@
 (編集中)
 
-完成画像
+![最終版](https://i.gyazo.com/edafffdedf1e23f0e5f2f079104a3f94.png)
 
 ## Who 制作者
 金娜煐・塚本明日香
@@ -31,15 +31,15 @@
 
 市販のハンドミラーとプラスチックでどのくらい反射するかを試したところ、あまり遠く（奥）まで反射しなかったためハーフミラーを購入した。
 
-プラスチック画像
+![試作](https://i.gyazo.com/062aabc2e7ef025c5650d5e5a38fcdab.png)
 
 LEDテープを仮止めした際の歪みが大きかったため、しっかり貼り付け固定した。
 
-歪み画像
+![歪み](https://i.gyazo.com/4755f3d6fe467dcc13c2d604394a8a8c.png)
 
-固定中画像 2枚
+![テープ固定](https://i.gyazo.com/3e2d1d2021ff8a6eb60da73e613bd401.png)
 
-![](https://i.gyazo.com/509d860400bb4f8de9182a5f970d7dfe.png)
+![固定後](https://i.gyazo.com/509d860400bb4f8de9182a5f970d7dfe.png)
 
 ## 来場者からのコメント
 
