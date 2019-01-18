@@ -43,55 +43,57 @@ _初期は「浦島太郎体験」をテーマにしており、玉手箱をイ�
 
 この時点で、時計を動かすプログラムは完成。
 
-`int a = 2; `
-`int b = 4; `
-`int c = 1000; `
-`bool isA = false; `
-`const int pulse_time = 150; //コイルに電圧を与える時間 `
+```
+int a = 2; 
+int b = 4; 
+int c = 1000; 
+bool isA = false; 
+const int pulse_time = 150; //コイルに電圧を与える時間 
 
-`void pulse_reverse() { `
- `if (isA) { `
- `digitalWrite(a, HIGH); `
- `delay(c-pulse_time); `
- `digitalWrite(a, LOW); `
- `delay(pulse_time); `
- `}  `
- `else { `
- `digitalWrite(b, HIGH); `
- `delay(c-pulse_time); `
- `digitalWrite(b, LOW); `
- `delay(pulse_time); `
- `} `
- `isA = !isA; `
-`} `
+void pulse_reverse() { 
+ if (isA) { 
+ digitalWrite(a, HIGH); 
+ delay(c-pulse_time); 
+ digitalWrite(a, LOW); 
+ delay(pulse_time); 
+ }  
+ else { 
+ digitalWrite(b, HIGH); 
+ delay(c-pulse_time); 
+ digitalWrite(b, LOW); 
+ delay(pulse_time); 
+ } 
+ isA = !isA; 
+} 
 
-`void pulse() { `
- `if (isA) { `
- `digitalWrite(a, HIGH); `
- `delay(pulse_time); `
- `digitalWrite(a, LOW); `
- `delay(c-pulse_time); `
- `}  `
- `else { `
- `digitalWrite(b, HIGH); `
- `delay(pulse_time); `
- `digitalWrite(b, LOW); `
- `delay(c-pulse_time); `
- `} `
- `isA = !isA; `
-`} `
+void pulse() { 
+ if (isA) { 
+ digitalWrite(a, HIGH); 
+ delay(pulse_time); 
+ digitalWrite(a, LOW); 
+ delay(c-pulse_time); 
+ }  
+ else { 
+ digitalWrite(b, HIGH); 
+ delay(pulse_time); 
+ digitalWrite(b, LOW); 
+ delay(c-pulse_time); 
+ } 
+ isA = !isA; 
+} 
 
-`void setup() { `
- `digitalWrite(a, LOW); `
- `digitalWrite(b, LOW); `
- `pinMode(a, OUTPUT); `
- `pinMode(b, OUTPUT); `
-`} `
+void setup() { 
+ digitalWrite(a, LOW); 
+ digitalWrite(b, LOW); 
+ pinMode(a, OUTPUT); 
+ pinMode(b, OUTPUT); 
+} 
 
-`void loop()  `
-`{ `
- `pulse(); `
-`}`
+void loop()  
+{ 
+ pulse(); 
+}
+```
 
 ### 12月15日（展示前日） 外装制作
 
