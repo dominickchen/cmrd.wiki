@@ -56,6 +56,7 @@
 <img src="https://user-images.githubusercontent.com/43635527/51438686-b1abcb00-1cf2-11e9-8fd5-f571bcd3e024.jpg" width = "250px" height = "390px">
 <img src="https://user-images.githubusercontent.com/43635527/51438704-f9caed80-1cf2-11e9-82f0-28e58e85c669.jpg" width = "250px" height = "390px">
 <img src="https://user-images.githubusercontent.com/43635527/51438717-241cab00-1cf3-11e9-9ca6-bf01c1c5686d.jpg" width = "250px" height = "390px">
+
 * 被験者へのインタビュー映像より
 
 # 反省
