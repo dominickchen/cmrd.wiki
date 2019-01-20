@@ -122,7 +122,7 @@ cdsセンサーで光量を計測→一定数以上なら振動する、それ�
 <br>![Image from Gyazo](https://gyazo.com/acafc3e6d314665b2f32053af88121b4.png)
 <br>[名刺印刷のプリスタ](https://printsta.jp/)に発注
 * デバイスの入れ物
-<br>ユザワヤで見つけたジャストサイズの入れ物を超音波カッターで配線用の穴あけ加工。
+<br>ユザワヤで見つけたジャストサイズの入れ物を超音波カッターで配線用の穴あけ加工しヤスリで削る。
 <br>![Image from Gyazo](https://i.gyazo.com/3bc8e8f143e760a079175c05bebbafd2.png)
 * 支柱
 <br>木材で作っていたが、断念。代わりのものを橋田研から貸していただいた
