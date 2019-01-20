@@ -130,8 +130,10 @@ cdsセンサーで光量を計測→一定数以上なら振動する、それ�
 <br>編集したものを光沢紙にコンビニで印刷、額縁に入れた。
 
 ## 軌道修正したこと
+
 ### 心音の情報量が多すぎてArduinoのコンパイルが終わらない問題
 もともと心音を集音し、その1秒間を単調にリピートしていたが、もっと強弱をつけたりした方が作品として伝えたいことがわかりやすくなるのでは？というコメントを中間発表でいただき、なんとか速さを変えようとする。データを別のファイルに置き換えれば大丈夫、との話を聞き挑戦したものの、やはり心音のテキストデータは大きすぎたのでコンパイルが終わらず断念。1秒の心音をdelayで速度変化をつけて再生することにした。
+
 ### 連携できなかったprocessing
 Arduinoとprocessingの連携まであと一歩及ばず...
 もともと前年の[graysclae展](https://github.com/dominickchen/cmrd/wiki/exhibition:Grayscale)の心臓祭器との差別化したり、（もともと細胞ぷちぷちだったので）細胞らしさや生きている感覚を強く描いたりするために、映像をつけたいと考えていた。中間発表時点ではprocessing_umu_01で連携ができていたものの、わかりづらいとのコメントをいただいたため、processingのスケッチから書き直すことに。よりわかりやすく生きていることを表現し、かつ細胞から離れて、音声ファイルを読み込むと心電図のような波形のできるprocessing_umu_02が完成！<br>しかし、Arduinoで再生する心音を一つのファイルで再生するのではなくdelayをつけてリピートすることになったり、processingでは綺麗な波形を作れる心音の音源を使うとArduinoで変な音がしたり、Arduinoでちゃんと音がなる音源を使うと波形が綺麗にできなかったりしたため、連携まで手が及ばなかった。<br>
@@ -142,13 +144,16 @@ processing_umu_02
 
 <br>
 ## 失敗談
+
 ### 3Dプリンターでミスプリント連発
-<br>一度停止してやり直したあと、そのままやると設定がずれているのでこんなことに。
-<br>![Image from Gyazo](https://gyazo.com/cebc9fa0bde629360268e380b24ec302.png)
-<br>きちんとリセットし直してから印刷し直すことで解決
-<br>![Image from Gyazo](https://gyazo.com/d2489f5afde6d661581351eba2704542.png)
-<br>![Image from Gyazo](https://gyazo.com/b526bc9d6a388d490e67c93c3f5d4e4b.png)
+<br> 一度停止してやり直したあと、そのままやると設定がずれているのでこんなことに。
+<br> ![Image from Gyazo](https://gyazo.com/cebc9fa0bde629360268e380b24ec302.png)
+<br> きちんとリセットし直してから印刷し直すことで解決
+<br> ![Image from Gyazo](https://gyazo.com/d2489f5afde6d661581351eba2704542.png)
+<br> ![Image from Gyazo](https://gyazo.com/b526bc9d6a388d490e67c93c3f5d4e4b.png)
+
 ### カーテンの支柱危険問題
+
 <br>木造で支柱を作ろうとしたがグラグラ...
 <br>![Image from Gyazo](https://gyazo.com/e12ca7980c866a9e152815ba9c2f5204.png)
 <br>安全面を考慮して橋田研から安全に使える支柱を借りることで解決
