@@ -1,11 +1,12 @@
 ## はじめに
 ## 作品紹介
-#What?
+*What?
+***
+
 心臓電話（自身の鼓動を遠方の相手に伝えるデバイス）
 https://i.gyazo.com/88d35a8d4625d64fe792731a15989a69.jpg
 #Why?
 #How?
-
 ## 研究の流れ
 ### [1.文献検索・リサーチ](https://github.com/dominickchen/cmrd/wiki/yoshidasakurako/文献検索・リサーチ)
 ### [２.アンケート集計](https://github.com/dominickchen/cmrd/wiki/yoshidasakurako/アンケート集計)
