@@ -53,7 +53,9 @@
 
 * 被験者が取り組んだ課題の一例
 <img src="https://user-images.githubusercontent.com/43635527/51438593-82e12500-1cf1-11e9-85b9-c02046fe241c.jpg" width = "250px" height = "390px">
-
+<img src="https://github.com/dominickchen/cmrd/files/2776515/kabe_0001.pdf" width = "250px" height = "390px">
+<img src="https://github.com/dominickchen/cmrd/files/2776516/mana_0001.pdf" width = "250px" height = "390px">
+<img src="https://github.com/dominickchen/cmrd/files/2776517/mori_0002.pdf" width = "250px" height = "390px">
 * 被験者へのインタビュー映像より
 
 # 反省
