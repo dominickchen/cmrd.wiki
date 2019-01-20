@@ -58,6 +58,7 @@
 <img src="https://user-images.githubusercontent.com/43635527/51438717-241cab00-1cf3-11e9-9ca6-bf01c1c5686d.jpg" width = "250px" height = "390px">
 
 * 被験者へのインタビュー映像より
+<img width="898" alt="2019-01-20 20 39 04" src="https://user-images.githubusercontent.com/43635527/51438788-c9d01a00-1cf3-11e9-9f7c-9fb88a0092ee.png">
 
 # 反省
 ## 【工夫した点】
