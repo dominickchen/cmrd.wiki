@@ -5,10 +5,10 @@
 <a href="https://gyazo.com/0db1853b90a3682f5ed5eed7386d176a"><img src="https://i.gyazo.com/0db1853b90a3682f5ed5eed7386d176a.png" alt="Image from Gyazo" width="300"/></a>
 ## 研究の流れ
 ### 1.リサーチ
-* [心臓ピクニック](http://www.junji.org/heartbeatpicnic/indexj.htm)
-* [振動電話 ふるえ](http://touch100.org/book/201510/contents1.html)
-* [体温ハート(2010)](https://www.youtube.com/watch?v=hFLuzy2UkfM)
-* [Pillow-talk(2015)](http://www.littleriot.com/pillow-talk/)
+* [心臓ピクニック](http://www.junji.org/heartbeatpicnic/indexj.htm)<br>
+* [振動電話 ふるえ](http://touch100.org/book/201510/contents1.html)<br>
+* [体温ハート(2010)](https://www.youtube.com/watch?v=hFLuzy2UkfM)<br>
+* [Pillow-talk(2015)](http://www.littleriot.com/pillow-talk/)<br>
 使うユーザー(who)と使われる時間(where)の使うときを想定して設計されている。
 * [MomenzzGLOBE(2017)](http://www.junji.org/heartbeatpicnic/indexj.htm)
 
