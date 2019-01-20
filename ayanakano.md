@@ -58,9 +58,9 @@
 <img src="https://user-images.githubusercontent.com/43635527/51438717-241cab00-1cf3-11e9-9ca6-bf01c1c5686d.jpg" width = "250px" height = "390px">
 
 * 被験者へのインタビュー映像より
-<img width="210" alt="2019-01-20 20 39 04" src="https://user-images.githubusercontent.com/43635527/51438788-c9d01a00-1cf3-11e9-9f7c-9fb88a0092ee.png">
+<img width="200" alt="2019-01-20 20 44 19" src="https://user-images.githubusercontent.com/43635527/51438837-9f329100-1cf4-11e9-8d04-9f2de8a4fa80.png"><img width="205" alt="2019-01-20 20 39 04" src="https://user-images.githubusercontent.com/43635527/51438788-c9d01a00-1cf3-11e9-9f7c-9fb88a0092ee.png">
 <img width="200" alt="2019-01-20 20 40 09" src="https://user-images.githubusercontent.com/43635527/51438795-e5d3bb80-1cf3-11e9-8f0a-85d366340e6a.png">
-<img width="200" alt="2019-01-20 20 44 19" src="https://user-images.githubusercontent.com/43635527/51438837-9f329100-1cf4-11e9-8d04-9f2de8a4fa80.png">
+
 # 反省
 ## 【工夫した点】
 * テーマ設定の際、まず考えたのが現実の概念を解明することだった。しかし、あまりにもテーマが広すぎたため、現実を認識した際に生まれる「記憶」やその曖昧さをテーマに置くことにした。
