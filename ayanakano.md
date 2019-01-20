@@ -52,7 +52,7 @@
 * 先行研究においては、はじめに記憶の課題となる文章や単語が用意されている。こうして用意される記憶は自身の経験とは元来関わりのないものであるが、私が扱ったのは、被験者自身にとっての忘れたくない、意味のある“記憶”である。
 
 * 被験者が取り組んだ課題の一例
-!<img src="https://user-images.githubusercontent.com/43635527/51438593-82e12500-1cf1-11e9-85b9-c02046fe241c.jpg" width = "250px" height = "420px">
+!<img src="https://user-images.githubusercontent.com/43635527/51438593-82e12500-1cf1-11e9-85b9-c02046fe241c.jpg" width = "250px" height = "400px">
 
 * 被験者へのインタビュー映像より
 
