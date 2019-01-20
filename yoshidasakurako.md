@@ -7,6 +7,7 @@
 ### 1.リサーチ
 * [心臓ピクニック](http://www.junji.org/heartbeatpicnic/indexj.htm)<br>
 * [振動電話 ふるえ](http://touch100.org/book/201510/contents1.html)<br>
+電話という離れた空間で振動を送り合うという新しいコミュニケーションのあり方。
 * [体温ハート(2010)](https://www.youtube.com/watch?v=hFLuzy2UkfM)<br>
 * [Pillow-talk(2015)](http://www.littleriot.com/pillow-talk/)<br>
 使うユーザー(who)と使われる時間(where)の使うときを想定して設計されている。
