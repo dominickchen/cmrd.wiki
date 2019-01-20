@@ -9,6 +9,7 @@
 * [振動電話 ふるえ](http://touch100.org/book/201510/contents1.html)
 * [体温ハート(2010)](https://www.youtube.com/watch?v=hFLuzy2UkfM)
 * [Pillow-talk(2015)](http://www.littleriot.com/pillow-talk/)
+使うユーザー(who)と使われる時間(where)の使うときを想定して設計されている。
 * [MomenzzGLOBE(2017)](http://www.junji.org/heartbeatpicnic/indexj.htm)
 
 ### ２.アンケート集計
