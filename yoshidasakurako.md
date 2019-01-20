@@ -4,13 +4,17 @@
 <br>
 <a href="https://gyazo.com/0db1853b90a3682f5ed5eed7386d176a"><img src="https://i.gyazo.com/0db1853b90a3682f5ed5eed7386d176a.png" alt="Image from Gyazo" width="300"/></a>
 ## 研究の流れ
-### [1.文献検索・リサーチ](https://github.com/dominickchen/cmrd/wiki/yoshidasakurako/文献検索・リサーチ)
-### [２.アンケート集計](https://github.com/dominickchen/cmrd/wiki/yoshidasakurako/アンケート集計)
-### [３.プロトタイプ作成](https://github.com/dominickchen/cmrd/wiki/yoshidasakurako/プロトタイプ作成)
-### [４.研究](https://github.com/dominickchen/cmrd/wiki/yoshidasakurako/研究)
-### [５.設計](https://github.com/dominickchen/cmrd/wiki/yoshidasakurako/設計)
-### [６.実験](https://github.com/dominickchen/cmrd/wiki/yoshidasakurako/実験)
-### [７.執筆・まとめ](https://github.com/dominickchen/cmrd/wiki/yoshidasakurako/執筆・まとめ)
+### 1.リサーチ
+* [心臓ピクニック]（http://www.junji.org/heartbeatpicnic/indexj.htm）
+* 伝える側へのデバイスの形状や伝えている感覚も意識して設計していくべき。
+* 伝える側へのデバイスの形状や伝えている感覚も意識して設計していくべき。
+* 伝える側へのデバイスの形状や伝えている感覚も意識して設計していくべき。
+### [２.アンケート集計]
+### [３.プロトタイプ作成]
+### [４.研究]
+### [５.設計]
+### [６.実験]
+### [７.執筆・まとめ]
 
 ## 【今後の改善点】
 * 遠距離恋愛の男女を対象としている以上、今後も対象者に焦点を当てた実験を行っていくべき。
