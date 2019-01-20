@@ -5,7 +5,7 @@
 <a href="https://gyazo.com/0db1853b90a3682f5ed5eed7386d176a"><img src="https://i.gyazo.com/0db1853b90a3682f5ed5eed7386d176a.png" alt="Image from Gyazo" width="300"/></a>
 ## 研究の流れ
 ### 1.リサーチ
-* [心臓ピクニック]（http://www.junji.org/heartbeatpicnic/indexj.htm）
+* [心臓ピクニック](http://www.junji.org/heartbeatpicnic/indexj.htm)
 * 伝える側へのデバイスの形状や伝えている感覚も意識して設計していくべき。
 * 伝える側へのデバイスの形状や伝えている感覚も意識して設計していくべき。
 * 伝える側へのデバイスの形状や伝えている感覚も意識して設計していくべき。
