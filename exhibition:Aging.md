@@ -35,7 +35,7 @@
 * 自己犠牲絵画
 * tear layer
 * モノカタリ
-* わかいことばのし
+* [わかいことばのし](https://github.com/dominickchen/cmrd/wiki/わかいことばのし)
 * コトは生きている
 * [TV Karesansui](https://github.com/dominickchen/cmrd/wiki/TV-Karesansui)
 * [氷時計](https://github.com/dominickchen/cmrd/wiki/ice_timer)
