@@ -6,9 +6,9 @@
 ## 研究の流れ
 ### 1.リサーチ
 * [心臓ピクニック](http://www.junji.org/heartbeatpicnic/indexj.htm)
-* 伝える側へのデバイスの形状や伝えている感覚も意識して設計していくべき。
-* 伝える側へのデバイスの形状や伝えている感覚も意識して設計していくべき。
-* 伝える側へのデバイスの形状や伝えている感覚も意識して設計していくべき。
+* [振動電話 ふるえ](http://touch100.org/book/201510/contents1.html)
+* [心臓ピクニック](https://www.nttdocomo.co.jp/binary/pdf/corporate/technology/rd/technical_journal/bn/vol18_4/vol18_4_061jp.pdf)
+* [心臓ピクニック](http://www.junji.org/heartbeatpicnic/indexj.htm)
 ### [２.アンケート集計]
 ### [３.プロトタイプ作成]
 ### [４.研究]
