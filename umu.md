@@ -100,7 +100,7 @@ delayで速度変化をつけ、1秒の心音をリピートしている。<br>
 cdsセンサーで光量を計測→一定数以上なら振動する、それ以外は止まっている<br>
 ただし、ずっと光センサーを抑え続けているとdelayをすごくゆっくりに設定しているので止まっているように感じる。<br>
 1秒の心音はテキスト化したデータを使用
-####参考にしたもの
+#### 参考にしたもの
 * [【Arduino】WAVまたはMP3ファイルを再生する](http://nn-hokuson.hatenablog.com/entry/2017/09/01/092945)
 * [Prototyping Lab 第2版 ――「作りながら考える」ためのArduino実践レシピ](https://www.oreilly.co.jp/books/9784873117898/)p357-
 #### 本番で使ったArduinoのスケッチ
@@ -113,15 +113,17 @@ cdsセンサーで光量を計測→一定数以上なら振動する、それ�
 * GND、CDSセル（−)
 ### 外装
 3Dプリンターで印刷。データは以下の通り
+[umu外装stl.データ](https://drive.google.com/drive/folders/1L3wv4As4ABVR8EgtCw5VFQMAOLraRLqK?usp=sharing)
 ### その他周辺物
 * カーテン
 <br>オーガンジーをミシンで加工
 * 同意書
 <br>illustratorでデータを作成し、名刺印刷会社で作成
 <br>![Image from Gyazo](https://gyazo.com/acafc3e6d314665b2f32053af88121b4.png)
-
+<br>[名刺印刷のプリスタ](https://printsta.jp/)に発注
 * デバイスの入れ物
 <br>ユザワヤで見つけたジャストサイズの入れ物を超音波カッターで配線用の穴あけ加工。
+<br>![Image from Gyazo](https://i.gyazo.com/3bc8e8f143e760a079175c05bebbafd2.png)
 * 支柱
 <br>木材で作っていたが、断念。代わりのものを橋田研から貸していただいた
 * 体験手順説明
