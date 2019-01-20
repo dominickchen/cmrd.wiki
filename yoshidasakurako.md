@@ -1,7 +1,7 @@
 ## はじめに
 ## 作品紹介
 * 心臓電話（自身の鼓動を遠方の相手に伝えるデバイス）
-<img src="https://i.gyazo.com/88d35a8d4625d64fe792731a15989a69.jpg" alt="Image from Gyazo" width="2000"/>
+[![Image from Gyazo](https://i.gyazo.com/88d35a8d4625d64fe792731a15989a69.jpg)](https://gyazo.com/88d35a8d4625d64fe792731a15989a69)
 
 ## 研究の流れ
 ### [1.文献検索・リサーチ](https://github.com/dominickchen/cmrd/wiki/yoshidasakurako/文献検索・リサーチ)
