@@ -4,7 +4,7 @@
 * 反省
 
 # 論文URL
-https://drive.google.com/drive/folders/1oyQAWB0GeleluIGgCczAPJZWaxOabjwf
+https://drive.google.com/file/d/13taGLkl1cpFIKAooh7ttxDjT_unJ1Ls8/view?usp=sharing
 
 # 5W1H
 ## Who
