@@ -26,7 +26,7 @@
 * 自身の名前に関するアンケート集計
 * 名前に対するイメージの調査
 * カードを使用した実験
-
+* 卒論（https://drive.google.com/open?id=1bkTAOI8lf17DU3BXUuIANSCTFZ3E8-QQ）
 
 ## Why
 * 自分の名前について興味があったところから始まる
