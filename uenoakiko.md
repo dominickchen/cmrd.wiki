@@ -87,7 +87,7 @@ public class GameOver: MonoBehaviour {
 
 		void Update()
 		{
-		if (Time.time - startTime > limitTime)　// 3日間操作しないと
+			if (Time.time - startTime > limitTime)　// 3日間操作しないと
 			{	
 				SceneManager.LoadScene("GameOverScene");　// ゲームオーバーシーンに遷移
 			}
@@ -116,11 +116,13 @@ public class ControllServo : MonoBehaviour {
 	[Range(0,255)]
 	public int servoValue;
 
-	void Start () {
+	void Start () 
+	{
 		UduinoManager.Instance.pinMode (9, PinMode.Servo);   
 	}
 		
-	void Update () {
+	void Update () 
+		{
 		if (Input.GetMouseButtonDown (0))　// 左クリックすると
 		{　
 			UduinoManager.Instance.analogWrite (9, 0);　// サーボが0まで回転
@@ -129,7 +131,8 @@ public class ControllServo : MonoBehaviour {
 		}
 	}
 
-	void DelayMethod () {
+	void DelayMethod () 
+	{
 		UduinoManager.Instance.analogWrite (9, 30);　// サーボが30まで回転
 	}
 }
