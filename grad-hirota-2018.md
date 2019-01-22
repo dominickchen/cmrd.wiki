@@ -1,3 +1,6 @@
+# 卒論本文
+https://drive.google.com/open?id=1slnXQK7ymDCA_5iF3_y2UzDhXY2T0JPi
+
 # 目次
 * 5W1H
 * 反省
