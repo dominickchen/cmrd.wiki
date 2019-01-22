@@ -89,7 +89,7 @@ public class GameOver: MonoBehaviour {
 		{
 		if (Time.time - startTime > limitTime)　// 3日間操作しないと
 			{	
-			SceneManager.LoadScene("GameOverScene");　// ゲームオーバーシーンに遷移
+				SceneManager.LoadScene("GameOverScene");　// ゲームオーバーシーンに遷移
 			}
 		}
 	}
@@ -121,14 +121,15 @@ public class ControllServo : MonoBehaviour {
 	}
 		
 	void Update () {
-		if (Input.GetMouseButtonDown (0)) {　// 左クリックすると
+		if (Input.GetMouseButtonDown (0))　// 左クリックすると
+		{　
 			UduinoManager.Instance.analogWrite (9, 0);　// サーボが0まで回転
 
 			Invoke ("DelayMethod", 0.5f);　// 0.5秒後に
 		}
 	}
 
-	void DelayMethod(){
+	void DelayMethod () {
 		UduinoManager.Instance.analogWrite (9, 30);　// サーボが30まで回転
 	}
 }
