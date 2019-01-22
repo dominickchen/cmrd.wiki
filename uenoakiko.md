@@ -36,15 +36,15 @@ using System.Collections;
 
 public class SwingScript : MonoBehaviour
 {
-	public float speed = 1.0f;
-	public float maxRotation = 10.0f;
-	public float swingDuration = 3f;
+	public float speed = 1.0f;　// 揺れる速さ
+	public float maxRotation = 10.0f;　//揺れる最大角度
+	public float swingDuration = 3f;　//揺れる秒数
 
 	void Update()
 	{
-		if (Input.GetMouseButtonDown(0))
+		if (Input.GetMouseButtonDown(0))　// 左クリックすると
 		{
-			StartCoroutine(Swing(swingDuration));
+			StartCoroutine(Swing(swingDuration));　// コルーチン開始
 		}
 	}
 
@@ -78,7 +78,7 @@ using UnityEngine.SceneManagement;
 public class GameOver: MonoBehaviour {
 
 		float startTime;
-		float limitTime= 259200.0f;
+		float limitTime= 259200.0f;　// 3日間
 
 		void Start()
 		{
@@ -87,9 +87,9 @@ public class GameOver: MonoBehaviour {
 
 		void Update()
 		{
-		if (Time.time - startTime > limitTime)
+		if (Time.time - startTime > limitTime)　// 3日間操作しないと
 			{	
-			SceneManager.LoadScene("GameOverScene");
+			SceneManager.LoadScene("GameOverScene");　// ゲームオーバーシーンに遷移
 			}
 		}
 	}
@@ -121,15 +121,15 @@ public class ControllServo : MonoBehaviour {
 	}
 		
 	void Update () {
-		if (Input.GetMouseButtonDown (0)) {
-			UduinoManager.Instance.analogWrite (9, 0);
+		if (Input.GetMouseButtonDown (0)) {　// 左クリックすると
+			UduinoManager.Instance.analogWrite (9, 0);　// サーボが0まで回転
 
-			Invoke ("DelayMethod", 0.5f);
+			Invoke ("DelayMethod", 0.5f);　// 0.5秒後に
 		}
 	}
 
 	void DelayMethod(){
-		UduinoManager.Instance.analogWrite (9, 30);
+		UduinoManager.Instance.analogWrite (9, 30);　// サーボが30まで回転
 	}
 }
 ```
