@@ -37,8 +37,8 @@ using System.Collections;
 public class SwingScript : MonoBehaviour
 {
 	public float speed = 1.0f;　// 揺れる速さ
-	public float maxRotation = 10.0f;　//揺れる最大角度
-	public float swingDuration = 3f;　//揺れる秒数
+	public float maxRotation = 10.0f;　// 揺れる最大角度
+	public float swingDuration = 3f;　// 揺れる秒数
 
 	void Update()
 	{
