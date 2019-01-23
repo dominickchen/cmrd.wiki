@@ -34,8 +34,7 @@ Twitterアカウントのつぶやきを分析・保存するwebサービス
 * マッピングされたユーザーは自分にどのような傾向があるのか把握することができ、かつ周りの人（フォロワーや有名人）がどのような位置にいるのか理解することができる。  
 そうすることにより、ユーザーのSNS環境を含めた状況を客観的に見返すことができるのではないかと思っていた。
 * 当時はTwitterログイン機能をつけることで鍵垢からの利用できるようにし、先行事例と差別化しようとしていた。
-![初期のイメージ](https://drive.google.com/file/d/1ciWVWd1a2lPLzi2oDY1a500x8nXo5yr6/view?usp=sharing)
-
+[初期イメージ](https://drive.google.com/file/d/1ciWVWd1a2lPLzi2oDY1a500x8nXo5yr6/view?usp=sharing)
 
 ### 2.制作（実際）のスケジュール
 * 9月夏合宿　卒論案と進捗報告
