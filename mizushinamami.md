@@ -7,8 +7,8 @@
 ## 概要
 
 ## 論文題目
-モバイルメディアの延長としてのSNS観の形成および個人的なSNS史の可能性
-[論文](https://drive.google.com/open?id=1kzhj6P6iNHB1sBqrIb6nyBQOIycjxxqu)
+モバイルメディアの延長としてのSNS観の形成および個人的なSNS史の可能性  
+[論文はこちら](https://drive.google.com/open?id=1kzhj6P6iNHB1sBqrIb6nyBQOIycjxxqu)
 ## Who
 4年(1期)：水品真実
 ## When
