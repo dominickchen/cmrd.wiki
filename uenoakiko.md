@@ -154,3 +154,5 @@ public class ControllServo : MonoBehaviour {
 ## 【今後の展望】
 ・よりゲーム要素を加えることで、育成ゲームとして多くの人に遊んでもらいたい。<br/>
 ・リアル（マウス入力）→デジタル（CG植物の揺れ）→リアル（インテリア植物の揺れ）という入力/出力のかたちを生かせば、「画面を越えた」といえるゲームは作れるのではないだろうか。
+## 【卒論】
+[URL](https://drive.google.com/open?id=1pXlL3KbgJAOUvAkZ6C0tGMqaZfU20CMz)
