@@ -93,5 +93,3 @@ BGMは、アーティストや人気ランキング、テーマごと分類さ�
 
 ・料理がマンネリ化してしまっている主婦や飲食店のキッチンスタッフなどを対象に、作り手側のバージョンも作りたい。
 
-#リンク
-https://drive.google.com/file/d/1zIkc89XhXptIvvFEIUTxhQ4Pl0GxQ_j9/view?usp=drivesdk
