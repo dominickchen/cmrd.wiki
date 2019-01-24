@@ -1,3 +1,7 @@
+# 「名前が人に与える影響とイメージ」
+
+https://drive.google.com/drive/folders/1oyQAWB0GeleluIGgCczAPJZWaxOabjwf
+
 # 目次
 * 5W1H
 * 反省
