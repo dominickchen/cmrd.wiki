@@ -1,4 +1,4 @@
-##ゼミ論文
+## ゼミ論文
 https://drive.google.com/drive/folders/1oyQAWB0GeleluIGgCczAPJZWaxOabjwf
 
 ## Who
