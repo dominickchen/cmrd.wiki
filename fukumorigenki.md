@@ -1,6 +1,6 @@
 # 「名前が人に与える影響とイメージ」
 
-https://drive.google.com/drive/folders/1oyQAWB0GeleluIGgCczAPJZWaxOabjwf
+https://drive.google.com/open?id=1MXcoDlrOsmE23_5f_dh8HvwJ4PeJ_4HC
 
 # 目次
 * 5W1H
