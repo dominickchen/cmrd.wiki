@@ -2,8 +2,7 @@
 作品制作・展示会運営などの区分にかかわらずaging展を通じて感じたことや、来場者の方から伺ったaging展全体に関するコメントなどを共有するページです。小さな気づきでも今後のために残したいなと思って作ったので、誰でも皆さん書いてくださったら嬉しいです！
 <br>　ex)・　文章(名前)の形式でお願いします~
 
-※展示後に主に3年生対象で実施したアンケート集計結果もこちらに載せておきます。↓
-* https://drive.google.com/open?id=1qMHMmXw8xawWBNhv_ez_5NKURJfh1ANDnDOSm_Q1lA0
+※展示後に主に3年生対象で実施したアンケート集計結果も[こちら](https://drive.google.com/open?id=1qMHMmXw8xawWBNhv_ez_5NKURJfh1ANDnDOSm_Q1lA0)に載せておきます。
 
 ### コメント
 * 執筆中....(くりもと)
