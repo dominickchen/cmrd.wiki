@@ -98,84 +98,85 @@ PHPを用いて、ラジオボタンで選択をして検索を掛ける形式�
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+
 <title>色名をさがす</title>
-　　　　　<!-- BootstrapのCSS読み込み -->
+// BootstrapのCSS読み込み 
 <link href="css/bootstrap.css" rel="stylesheet">
-　　　　　<!-- jQuery読み込み -->
+// jQuery読み込み 
 <script type="text/javascript" src="js/jquery-3.3.1.min.js"></script>
-　　　　　<!-- BootstrapのJS読み込み -->
+// BootstrapのJS読み込み
 <script src="js/bootstrap.min.js"></script>
-</head>
+　</head>
+
 <body>
-<div>
-    <ul>
- <div class="pt-3 pl-3">色から色名をさがす</div><br>
+<div><ul>
+<div class="pt-3 pl-3">色から色名をさがす</div><br>
 <div class="px-4"><h5>みたい色名を選んでください。</h5><br></div>
-　　　　　<!-- ここから色名を表示させるコード -->
+
+// ここから色名を表示させるコード
 <div class="pt-3 pl-3">
 <div style="width:200px; height:100px; background:#0067C0;">
 </div></div>
 <div class="pt-1 pl-3"><label>色A：</label><br></div>
-<div class="pl-5">
-<li><a href="sikimeimiru.php?param=iroa">  呼ばれている色名</a></li>
-</label>
-<label>
-<li><a href="sikimeimiru.php?param=nadukea">  つけられた色名</a>
-</label>
+　<div class="pl-5">
+　　<li><a href="sikimeimiru.php?param=iroa">  呼ばれている色名</a></li>
+　</label>
+　<label>
+　　<li><a href="sikimeimiru.php?param=nadukea">  つけられた色名</a>
+　</label>
 </div><br>
 
-　　　　　<!-- ここまでで1セット。以下5色ぶん繰り返し -->
+// ここまでで1セット。以下5色ぶん繰り返し 
 <div class="pt-3 pl-3">
 <div style="width:200px; height:100px; background:#007D7F;">
 </div></div>
 <div class="pt-1 pl-3"><label>色B：</label><br></div>
-<div class="pl-5">
-<li><a href="sikimeimiru.php?param=irob">  呼ばれている色名</a></li>
-</label>
-<label>
-<li><a href="sikimeimiru.php?param=nadukeb">  つけられた色名</a>
-</label>
+　<div class="pl-5">
+　　<li><a href="sikimeimiru.php?param=irob">  呼ばれている色名</a></li>
+　</label>
+　<label>
+　　<li><a href="sikimeimiru.php?param=nadukeb">  つけられた色名</a>
+　</label>
 </div><br>
-<div style="width:200px; height:100px; background:#FFBE00;">
-</div>
 
-</div>
+<div class="pt-3 pl-3">
+<div style="width:200px; height:100px; background:#FFBE00;">
+</div></div>
 <div class="pt-1 pl-3"><label>色C：</label><br></div>
-<div class="pl-5">
-<li><a href="sikimeimiru.php?param=iroc">  呼ばれている色名</a></li>
-</label>
-<label>
-<li><a href="sikimeimiru.php?param=nadukec">  つけられた色名</a>
-</label>
+　<div class="pl-5">
+　　<li><a href="sikimeimiru.php?param=iroc">  呼ばれている色名</a></li>
+　</label>
+　<label>
+　　<li><a href="sikimeimiru.php?param=nadukec">  つけられた色名</a>
+　</label>
 </div><br>
+
 <div class="pt-3 pl-3">
 <div style="width:200px; height:100px; background:#BE0032;">
-</div>
-
-</div>
+</div></div>
 <div class="pt-1 pl-3"><label>色D：</label><br></div>
-<div class="pl-5">
-<li><a href="sikimeimiru.php?param=irod">  呼ばれている色名</a></li>
-</label>
-<label>
-<li><a href="sikimeimiru.php?param=naduked">  つけられた色名</a>
-</label>
+　<div class="pl-5">
+　　<li><a href="sikimeimiru.php?param=irod">  呼ばれている色名</a></li>
+　</label>
+　<label>
+　　<li><a href="sikimeimiru.php?param=naduked">  つけられた色名</a>
+　</label>
 </div>
-
 </div><br>
+
 <div class="pt-3 pl-3">
 <div style="width:200px; height:100px; background:#838383;">
 </div></div>
-  <div class="pt-1 pl-3"><label>色E：</label><br></div>
+<div class="pt-1 pl-3"><label>色E：</label><br></div>
   <div class="pl-5">
-  <li><a href="sikimeimiru.php?param=iroe">  呼ばれている色名</a></li>
+　  <li><a href="sikimeimiru.php?param=iroe">  呼ばれている色名</a></li>
   </label>
   <label>
-  <li><a href="sikimeimiru.php?param=nadukee">  つけられた色名</a>
+　  <li><a href="sikimeimiru.php?param=nadukee">  つけられた色名</a>
   </label>
-  </div><br>
+  </div>
   </label><br>
-　　　　　<!-- 本当はここまででよかった。苦闘の名残として残ってしまったが使えない検索ボタン -->
+// 本当はここまででよかった。以下は苦闘の名残として残ってしまったが使えない検索ボタン 
     <div class="pt-3 pl-3">
 <input type="submit"　button type="button" class="btn btn-default btn-lg" value=" 検索 "></ul>
   </form>
@@ -197,7 +198,6 @@ $dbName = 'color';
 $host = 'localhost:8889';
 // MySQLのDSN文字列
 $dsn = "mysql:host={$host};dbname={$dbName};charset=utf8";
-
 ?>
 
 <!DOCTYPE html>
