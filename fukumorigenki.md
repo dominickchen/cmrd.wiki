@@ -18,6 +18,7 @@ https://drive.google.com/open?id=1MXcoDlrOsmE23_5f_dh8HvwJ4PeJ_4HC
  
 
 ## When
+* 2017年後期　「偏見」チーム結成＆リサーチ
 * 2018年5月　卒論テーマ決め
 * 2018年8月～9月　名前に関する調査開始
 * 2018年9月～　卒論書き出し
@@ -27,17 +28,21 @@ https://drive.google.com/open?id=1MXcoDlrOsmE23_5f_dh8HvwJ4PeJ_4HC
 
 
 ## What
+* 人の偏見について調査
 * 自身の名前に関するアンケート集計
 * 名前に対するイメージの調査
 * カードを使用した実験
-* 卒論（https://drive.google.com/open?id=1bkTAOI8lf17DU3BXUuIANSCTFZ3E8-QQ）
+
 
 ## Why
+* 人の偏見について興味を持った
 * 自分の名前について興味があったところから始まる
 * ナンジャモンジャというカードゲームから構想を得て制作
 
 
 ## How
+
+
 ### 1.自身の名前に関する調査
 * 名前で人からイメ―ジされることがあるのか
 * 名前の由来通りに育ってきたか
@@ -49,6 +54,7 @@ https://drive.google.com/open?id=1MXcoDlrOsmE23_5f_dh8HvwJ4PeJ_4HC
 * 性格を表す１３項目を用意し（誠実、賢い、かわいらしいなど）、男女別でそのイメージに合う名前を選んでもらう
 * Googleフォームを利用し、大学生に調査
 
+https://drive.google.com/open?id=1PjdP3A5wixbu_aje_y6hutIfGN__maHCxqYFMKvXQ4Y
 
 
 ### 3.カードゲームを使用した実験
