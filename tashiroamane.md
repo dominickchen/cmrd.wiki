@@ -2,12 +2,18 @@
 ・5W1H<br>
 ・反省<br>
 # リンク集
-ゼミ論文
-（12/13提出版）：https://drive.google.com/open?id=1tSiRzEjOGTNBhLo1OdNXPfqlFlvTkMYZ<br>
-（1/24ブラッシュアップ版）https://drive.google.com/open?id=1rpcX-kCA-9pDqhfphlOXlOITWxFCGa7r<br>
+ゼミ論文<br>
+（12/13提出版）<br>
+https://drive.google.com/open?id=1tSiRzEjOGTNBhLo1OdNXPfqlFlvTkMYZ<br>
+（1/24ブラッシュアップ版）<br>
+https://drive.google.com/open?id=1rpcX-kCA-9pDqhfphlOXlOITWxFCGa7r<br>
+<br>
 制作物トップページ<br>
-（アンケートフォーム）：http://infinityloops.xyz/tashiro/sikimei1.php<br>
-（色名閲覧）：http://infinityloops.xyz/tashiro/sikimeiserch.html<br>
+（アンケートフォーム）<br>
+http://infinityloops.xyz/tashiro/sikimei1.php<br>
+（色名閲覧）<br>
+http://infinityloops.xyz/tashiro/sikimeiserch.html<br>
+
 # 5W1H
 ## Who
 田代天音(たしろあまね) ドミニクゼミ1期生
@@ -79,10 +85,239 @@ HTMLで検索画面を表示させ、リンクを押すときに定義づけを�
 しかし書きたい・論じたいことが絞れていなかったため、論文が無駄に長くなってしまった。何を書くためにどの情報が必要なのかという取捨選択が必要。<br>
 また戸山図書館に絞って資料を調べていたら、中央図書館にいい（網羅性の高い）資料があることに提出直前まで気づかなかった。文キャン民は気を付けるべし。<br>
 
+# プログラミングで苦労した点
+## 色名閲覧画面トップ
+PHPを用いて、ラジオボタンで選択をして検索を掛ける形式を考えていたが、先生に相談したところ、HTMLで書き、リンクから結果表示ページに飛ばすという形式をすすめられた。以下が該当ページのコードである。<br>
+```<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>色名をさがす</title>
+　　　　　<!-- BootstrapのCSS読み込み -->
+<link href="css/bootstrap.css" rel="stylesheet">
+　　　　　<!-- jQuery読み込み -->
+<script type="text/javascript" src="js/jquery-3.3.1.min.js"></script>
+　　　　　<!-- BootstrapのJS読み込み -->
+<script src="js/bootstrap.min.js"></script>
+</head>
+<body>
+<div>
+    <ul>
+ <div class="pt-3 pl-3">色から色名をさがす</div><br>
+<div class="px-4"><h5>みたい色名を選んでください。</h5><br></div>
+　　　　　<!-- ここから色名を表示させるコード -->
+<div class="pt-3 pl-3">
+<div style="width:200px; height:100px; background:#0067C0;">
+</div></div>
+<div class="pt-1 pl-3"><label>色A：</label><br></div>
+<div class="pl-5">
+<li><a href="sikimeimiru.php?param=iroa">  呼ばれている色名</a></li>
+</label>
+<label>
+<li><a href="sikimeimiru.php?param=nadukea">  つけられた色名</a>
+</label>
+</div><br>
+
+　　　　　<!-- ここまでで1セット。以下5色ぶん繰り返し -->
+<div class="pt-3 pl-3">
+<div style="width:200px; height:100px; background:#007D7F;">
+</div></div>
+<div class="pt-1 pl-3"><label>色B：</label><br></div>
+<div class="pl-5">
+<li><a href="sikimeimiru.php?param=irob">  呼ばれている色名</a></li>
+</label>
+<label>
+<li><a href="sikimeimiru.php?param=nadukeb">  つけられた色名</a>
+</label>
+</div><br>
+<div style="width:200px; height:100px; background:#FFBE00;">
+</div>
+
+</div>
+<div class="pt-1 pl-3"><label>色C：</label><br></div>
+<div class="pl-5">
+<li><a href="sikimeimiru.php?param=iroc">  呼ばれている色名</a></li>
+</label>
+<label>
+<li><a href="sikimeimiru.php?param=nadukec">  つけられた色名</a>
+</label>
+</div><br>
+<div class="pt-3 pl-3">
+<div style="width:200px; height:100px; background:#BE0032;">
+</div>
+
+</div>
+<div class="pt-1 pl-3"><label>色D：</label><br></div>
+<div class="pl-5">
+<li><a href="sikimeimiru.php?param=irod">  呼ばれている色名</a></li>
+</label>
+<label>
+<li><a href="sikimeimiru.php?param=naduked">  つけられた色名</a>
+</label>
+</div>
+
+</div><br>
+<div class="pt-3 pl-3">
+<div style="width:200px; height:100px; background:#838383;">
+</div></div>
+  <div class="pt-1 pl-3"><label>色E：</label><br></div>
+  <div class="pl-5">
+  <li><a href="sikimeimiru.php?param=iroe">  呼ばれている色名</a></li>
+  </label>
+  <label>
+  <li><a href="sikimeimiru.php?param=nadukee">  つけられた色名</a>
+  </label>
+  </div><br>
+  </label><br>
+　　　　　<!-- 本当はここまででよかった。苦闘の名残として残ってしまったが使えない検索ボタン -->
+    <div class="pt-3 pl-3">
+<input type="submit"　button type="button" class="btn btn-default btn-lg" value=" 検索 "></ul>
+  </form>
+</div>
+</body>
+</html>
+```
+## 色名閲覧画面
+上記検索ページ同様、必要な色名だけを表示させる方法を先生に教えて頂いた。言い訳をすると、参考書を詰め込んだだけではだめだった。以下に該当ページのコードを掲載する。<br>
+```
+<?php
+require_once("lib/util.php");
+// データベースユーザ
+$user = 'testuser';
+$password = 'creativemediard';
+// 利用するデータベース
+$dbName = 'color';
+// MySQLサーバ
+$host = 'localhost:8889';
+// MySQLのDSN文字列
+$dsn = "mysql:host={$host};dbname={$dbName};charset=utf8";
+
+?>
+
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>色名をみる</title>
+<!-- BootstrapのCSS読み込み -->
+<link href="css/bootstrap.css" rel="stylesheet">
+<!-- jQuery読み込み -->
+<script type="text/javascript" src="js/jquery-3.3.1.min.js"></script>
+<!-- BootstrapのJS読み込み -->
+<script src="js/bootstrap.min.js"></script>
+<!-- Main Stylesheet File - workhtmlより。-->
+<!-- テーブル用のスタイルシート -->
+</head>
+<body>
+<div>
+
+  <?php
+
+  $param = $_GET['param'];
+
+  //MySQLデータベースに接続する
+  try {
+    $pdo = new PDO($dsn, $user, $password);
+    // プリペアドステートメントのエミュレーションを無効にする
+    $pdo->setAttribute(PDO::ATTR_EMULATE_PREPARES, false);
+    // 例外がスローされる設定にする
+    $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+    echo "データベース{$dbName}に接続しました。", "<br><br>";
+    // SQL文を作る（プレースホルダを使った式）
+    $sql = "SELECT age, gender,{$param} FROM colorname";
+    // プリペアドステートメントを作る
+    $stm = $pdo->prepare($sql);
+    // プレースホルダに値をバインドする
+    // SQL文を実行する
+    $stm->execute();
+    // 結果の取得（連想配列で受け取る）
+    $result = $stm->fetchAll(PDO::FETCH_ASSOC);
+
+    $columnName = "";
+
+    if ($param == "iroa") {
+      $columnName = "こう呼ぶ";
+    } else if ($param == "irob") {
+      $columnName = "こう呼ぶ";
+    } else if ($param == "iroc") {
+      $columnName = "こう呼ぶ";
+    }else if ($param == "irod") {
+      $columnName = "こう呼ぶ";
+    }else if ($param == "iroe") {
+      $columnName = "こう呼ぶ";
+    }else if ($param == "nadukea") {
+      $columnName = "つけられた名前";
+    }else if ($param == "nadukeb") {
+      $columnName = "つけられた名前";
+    }else if ($param == "nadukec") {
+      $columnName = "つけられた名前";
+    }else if ($param == "nadukeb") {
+      $columnName = "つけられた名前";
+    }else if ($param == "nadukee") {
+      $columnName = "つけられた名前";
+}
+  ?>
+
+
+<?php
+    if ($param == "iroa" || $param == "nadukea") {
+      echo "<ul><div style=\"height:100px; background:#0067C0;\"></div></div>";
+    }
+    else if ($param == "irob" || $param == "nadukeb") {
+      echo "<ul><div style=\"height:100px; background:#007D7F;\"><br></div></div>";
+    }
+    else if ($param == "iroc" || $param == "nadukec") {
+      echo "<ul><div style=\"height:100px; background:#FFBE00;\"></div></div>";
+    }
+    else if ($param == "irod" || $param == "naduked") {
+      echo "<ul><div style=\"height:100px; background:#BE0032;\"></div></div>";
+    }
+    else if ($param == "iroe" || $param == "nadukee") {
+      echo "<ul><div style=\"height:100px; background:#838383;\"></div></div>";
+    }
+    echo "<table class = table >";
+    echo "<thead><tr>";
+    echo "<th>", "性別", "</th>";
+    echo "<th>", "年齢", "</th>";
+    echo "<th>", $columnName , "</th>";
+    echo "</tr></thead>";
+    // 値を取り出して行に表示する
+    echo "<tbody>";
+    foreach ($result as $row){
+      // １行ずつテーブルに入れる
+      echo "<tr>";
+      echo "<td>", es($row['gender']), "</td>";
+      echo "<td>", es($row['age']), "</td>";
+      echo "<td>", es($row[$param]), "</td>";
+      echo "</tr>";
+    }
+    echo "</tbody>";
+    echo "</table>";
+
+  } catch (Exception $e) {
+    echo '<span class="error">エラーがありました。</span><br>';
+    echo $e->getMessage();
+    exit();
+  }
+
+  ?>
+  <div class="pt-3 pl-3">
+<input type="button" button type="button" class="btn btn-default btn-lg" value="戻る" onclick="location.href='sikimeiserch.html'">
+<br>
+<div class="pt-3 pl-3">
+</div></div>
+</body>
+</html>
+```
+
 # 反省
 ## 【工夫した点】
 ・回答がスマホ・PCどちらでもできるようにした。<br>
-・フォームの質問文を参考文献を参考にして作成し、ほしい答えをもらえるようにした。
+・フォームの質問文を参考文献を参考にして作成した。質問文に誤解を与えず、適切な答えをもらえるようにした。
 ## 【できなかったこと】
 ・調査対象に選んだ色が、暗めの色に偏っていた。<br>
 　JIS慣用色名を基準に「赤」「青」「黄」を選んだが、そのどれもが一般的な/私が想像していた「赤」「青」「黄」よりも暗く見えた。そのため、「一般的な色を見てもらって」それを何色と呼ぶか、という調査だったはずが、その暗さを表現する回答が多く、想定していたような回答を得ることができなかった。<br>
