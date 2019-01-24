@@ -53,6 +53,7 @@ https://drive.google.com/open?id=1MXcoDlrOsmE23_5f_dh8HvwJ4PeJ_4HC
 ### 2.自身の名前に関する調査
 * 名前で人からイメ―ジされることがあるのか
 * 名前の由来通りに育ってきたか
+
 など名前と自身の関係性についてGoogleフォーム使って調査
 
 
@@ -61,7 +62,7 @@ https://drive.google.com/open?id=1MXcoDlrOsmE23_5f_dh8HvwJ4PeJ_4HC
 * 性格を表す１３項目を用意し（誠実、賢い、かわいらしいなど）、男女別でそのイメージに合う名前を選んでもらう
 * Googleフォームを利用し、大学生に調査
 * 回答にばらつきの出る項目もあったがそれぞれの項目の結果に偏りが出た。
-!［］(https://i.gyazo.com/86ee2496979349a8b8684fca88f7ff19.jpg)
+!［］ (https://i.gyazo.com/86ee2496979349a8b8684fca88f7ff19.jpg)
 
 https://drive.google.com/open?id=1CX3gD3-JoVnSEc0MU6VKF3_6Nnw5NUW1jvpimf3OgUo
 
