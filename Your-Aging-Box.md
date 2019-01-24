@@ -46,6 +46,7 @@ _初期は「浦島太郎体験」をテーマにしており、玉手箱をイ�
 
 <details>
 <summary>ソースコード</summary>
+
 ```
 int a = 2; 
 int b = 4; 
@@ -97,7 +98,6 @@ void loop()
  pulse(); 
 }
 ```
-
 </details>
 
 ### 12月15日（展示前日） 外装制作
