@@ -13,6 +13,8 @@ https://drive.google.com/open?id=1rpcX-kCA-9pDqhfphlOXlOITWxFCGa7r<br>
 http://infinityloops.xyz/tashiro/sikimei1.php<br>
 （色名閲覧）<br>
 http://infinityloops.xyz/tashiro/sikimeiserch.html<br>
+（その他ページのリンク一覧）<br>
+http://infinityloops.xyz/tashiro/
 
 # 5W1H
 ## Who
