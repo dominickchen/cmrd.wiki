@@ -63,10 +63,6 @@ https://drive.google.com/open?id=1MXcoDlrOsmE23_5f_dh8HvwJ4PeJ_4HC
 * Googleフォームを利用し、大学生に調査
 * 回答にばらつきの出る項目もあったがそれぞれの項目の結果に偏りが出た。
 
- ![IMAGE ALT TEXT HERE](https://i.gyazo.com/86ee2496979349a8b8684fca88f7ff19.jpg)
-
- ![IMAGE ALT TEXT HERE](https://i.gyazo.com/thumb/1000/bb80f5bea1ccdee2dcf21a3e055c04cc-jpg.jpg)
-
 https://drive.google.com/open?id=1CX3gD3-JoVnSEc0MU6VKF3_6Nnw5NUW1jvpimf3OgUo
 
 
@@ -75,6 +71,10 @@ https://drive.google.com/open?id=1CX3gD3-JoVnSEc0MU6VKF3_6Nnw5NUW1jvpimf3OgUo
 * １人５枚のカードを持ち、そこに名前を書いてもらう。
 * 二人には５つの項目（明るい、優しいなど）をランダムに用意、そのイメージに合う名前を知り合いの名前から考えてもらいカードに記入してもらった。
 * 記入後お互いにカードを交換し、相手が記入した名前を予想してもらう。そこで名前に対するイメージに違いがあるのかを検証した。
+
+ ![IMAGE ALT TEXT HERE](https://i.gyazo.com/86ee2496979349a8b8684fca88f7ff19.jpg)
+
+ ![IMAGE ALT TEXT HERE](https://i.gyazo.com/thumb/1000/bb80f5bea1ccdee2dcf21a3e055c04cc-jpg.jpg)
 
 
 # 反省
