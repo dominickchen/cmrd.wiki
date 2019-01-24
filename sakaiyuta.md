@@ -1,6 +1,5 @@
 ## ゼミ論文
-https://drive.google.com/drive/folders/1oyQAWB0GeleluIGgCczAPJZWaxOabjwf
-CMRDSeminarThesis2018_酒井優太
+CMRDSeminarThesis2018_酒井優太.pdf
 
 ## Who
 　酒井優太（4年）
