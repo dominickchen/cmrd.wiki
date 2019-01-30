@@ -35,7 +35,7 @@
 参考図書：Arduinoをはじめよう(マッシモ・バンジ, マイケル・シロー,2015)
 * 機器や具体的なプログラム要素の理解
 * 心音センサによる感知（LED発光ダイオードを使って確認をした。）
-<a href="https://gyazo.com/3cb9cc22895e7d7468eeb705265659db"><img src="https://i.gyazo.com/3cb9cc22895e7d7468eeb705265659db.gif" alt="Image from Gyazo" width="180"/></a>
+<a href="https://gyazo.com/3cb9cc22895e7d7468eeb705265659db"><img src="https://i.gyazo.com/3cb9cc22895e7d7468eeb705265659db.gif" alt="" width="180"/></a>
 
 ### 2. プロトタイプ作成
 * 心音センサ・振動モーターを使って鼓動が直接振動する機械を設計。
