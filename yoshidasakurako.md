@@ -39,10 +39,11 @@
 
 ### 2. プロトタイプ作成
 * 
-
+<a href="https://gyazo.com/3bf9ba411a6de5c993fe18335999e1ba"><img src="https://i.gyazo.com/3bf9ba411a6de5c993fe18335999e1ba.gif" alt="Image from Gyazo" width="180"/></a>
 ### 3. 外装をつくる
 
-### 4.
+### 4.Wi-fi 環境下における設計
+
 ### 5. 完成・実験
 
 実験は計3回のタームに分けて行った。<br>
