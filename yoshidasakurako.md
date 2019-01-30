@@ -50,8 +50,8 @@
 * フェルトの塊を作り、２〜３時間ほどかけてニードルを刺しつづける。
 * その際、機械が入るような形にするため、内側からもニードルを刺してポケットのような形を意識して作った。
 * ハート形になるように、ハートのくぼみの部分を多く刺し、形を整える。
-<a href="https://gyazo.com/faf065b6dd835004d7230b997e54e050"><img src="https://i.gyazo.com/faf065b6dd835004d7230b997e54e050.jpg" alt="Image from Gyazo" width="5616"/></a>
-
+<a href="https://gyazo.com/faf065b6dd835004d7230b997e54e050"><img src="https://i.gyazo.com/faf065b6dd835004d7230b997e54e050.jpg" alt="Image from Gyazo" width="100"/></a>
+[![Image from Gyazo](https://i.gyazo.com/faf065b6dd835004d7230b997e54e050.jpg)](https://gyazo.com/faf065b6dd835004d7230b997e54e050)
 
 ### 4.Wi-fi 環境下における設計
 
