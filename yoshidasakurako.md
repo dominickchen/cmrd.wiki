@@ -41,6 +41,7 @@
 * 心音センサ・振動モーターを使って鼓動が直接振動する機械を設計。
 * 心音センサの特性上20秒ごとに1分間の心拍数が検知され、振動に伝わる仕組みになっている。（）
 <a href="https://gyazo.com/3bf9ba411a6de5c993fe18335999e1ba"><img src="https://i.gyazo.com/3bf9ba411a6de5c993fe18335999e1ba.gif" alt="Image from Gyazo" width="180"/></a>
+<br>
 <a href="https://gyazo.com/a3ba3c14f420b165a1b46b00663a333a"><img src="https://i.gyazo.com/a3ba3c14f420b165a1b46b00663a333a.gif" alt="Image from Gyazo" width="180"/></a>
 
 ### 3. 外装をつくる
