@@ -37,6 +37,17 @@
 * 機器や具体的なプログラム要素の理解
 * 心音センサによる感知（LED発光ダイオードを使って確認をした。）
 <a href="https://gyazo.com/3cb9cc22895e7d7468eeb705265659db"><img src="https://i.gyazo.com/3cb9cc22895e7d7468eeb705265659db.gif" alt="" width="180"/></a>
+使ったもの：
+＜出力モジュール（心拍センサ）＞
+* Grove - Ear-clip Heart Rate Sensor
+<a href="http://wiki.seeedstudio.com/Grove-Ear-clip_Heart_Rate_Sensor/?fbclid=IwAR2UQ4jSI4iyJmdUMkr0HQKgE83y1vl-8h3G8z1yYTYeInwvbyBDLja8eWA"><img src="https://i.gyazo.com/1c174fd622b32d7b5b4435cf6ec8e498.png" alt="Image from Gyazo" width="402"/></a>
+＜モーター＞
+* adafruit drv2605L
+<a href="https://gyazo.com/c4b2ea32c322b2c0344e885e419dd006"><img src="https://i.gyazo.com/c4b2ea32c322b2c0344e885e419dd006.png" alt="Image from Gyazo" width="213"/></a>
+＜出力バイブレーション＞
+
+接続・参考↓
+<a href="https://learn.adafruit.com/adafruit-drv2605-haptic-controller-breakout/arduino-code?fbclid=IwAR264Ij2MmiDTq9JztGuFFTByte19O1vQZIAdRxmtlpC27CC4Yt8r1gHGSM"><img src="https://i.gyazo.com/f6f945683d33fa5cf77c4dd2d543caf9.png" alt="Image from Gyazo" width="463"/></a>
 
 ### 2. プロトタイプ作成
 * 心音センサ・振動モーターを使って鼓動が直接振動する機械を設計。
