@@ -21,7 +21,7 @@
 普段意識することのない拍動を、日常的なコミュニケーションとして捉え直し、生活の一部として取り入れるのが目的。
 遠方では感じられない「触れた時のぬくもり」を「心音」によって感じさせることで、遠距離恋愛における「触れられないペイン」を支援することを試みた。
 <br>
-<a href="https://gyazo.com/0db1853b90a3682f5ed5eed7386d176a"><img src="https://i.gyazo.com/0db1853b90a3682f5ed5eed7386d176a.png" alt="Image from Gyazo" width="300"/></a>
+<img src="https://i.gyazo.com/0db1853b90a3682f5ed5eed7386d176a.png" alt="Image from Gyazo" width="300"/></a>
 
 自身の鼓動を遠方の相手に伝えることのできるデバイス。<br>
 普段意識することのない拍動を、日常的なコミュニケーションとして捉え直し、生活の一部として取り入れるのが目的。
@@ -35,19 +35,19 @@
 ### 1. Arduino技術習得
 参考図書：Arduinoをはじめよう(マッシモ・バンジ, マイケル・シロー,2015)
 * 機器や具体的なプログラム要素の理解
-* 心音センサによる感知（LED発光ダイオードを使って確認をした。）
-<a href="https://gyazo.com/3cb9cc22895e7d7468eeb705265659db"><img src="https://i.gyazo.com/3cb9cc22895e7d7468eeb705265659db.gif" alt="" width="180"/></a>
-使ったもの：
-＜出力モジュール（心拍センサ）＞
-* Grove - Ear-clip Heart Rate Sensor
+* 心音センサによる感知（LED発光ダイオードを使って確認をした。）<br>
+<img src="https://i.gyazo.com/3cb9cc22895e7d7468eeb705265659db.gif" alt="" width="180"/></a><br>
+使ったもの：<br>
+＜出力モジュール（心拍センサ）＞<br>
+* Grove - Ear-clip Heart Rate Sensor<br>
 <a href="http://wiki.seeedstudio.com/Grove-Ear-clip_Heart_Rate_Sensor/?fbclid=IwAR2UQ4jSI4iyJmdUMkr0HQKgE83y1vl-8h3G8z1yYTYeInwvbyBDLja8eWA"><img src="https://i.gyazo.com/1c174fd622b32d7b5b4435cf6ec8e498.png" alt="Image from Gyazo" width="402"/></a>
-＜モーター＞
-* adafruit drv2605L
-<a href="https://gyazo.com/c4b2ea32c322b2c0344e885e419dd006"><img src="https://i.gyazo.com/c4b2ea32c322b2c0344e885e419dd006.png" alt="Image from Gyazo" width="213"/></a>
-＜出力バイブレーション＞
+＜モーター＞<br>
+* adafruit drv2605L<br>
+<a href="https://gyazo.com/c4b2ea32c322b2c0344e885e419dd006"><img src="https://i.gyazo.com/c4b2ea32c322b2c0344e885e419dd006.png" alt="Image from Gyazo" width="213"/></a><br>
+＜出力バイブレーション＞<br>
 
-接続・参考↓
-<a href="https://learn.adafruit.com/adafruit-drv2605-haptic-controller-breakout/arduino-code?fbclid=IwAR264Ij2MmiDTq9JztGuFFTByte19O1vQZIAdRxmtlpC27CC4Yt8r1gHGSM"><img src="https://i.gyazo.com/f6f945683d33fa5cf77c4dd2d543caf9.png" alt="Image from Gyazo" width="463"/></a>
+接続・参考↓<br>
+<a href="https://learn.adafruit.com/adafruit-drv2605-haptic-controller-breakout/arduino-code?fbclid=IwAR264Ij2MmiDTq9JztGuFFTByte19O1vQZIAdRxmtlpC27CC4Yt8r1gHGSM"><img src="https://i.gyazo.com/f6f945683d33fa5cf77c4dd2d543caf9.png" alt="Image from Gyazo" width="463"/></a><br>
 
 ### 2. プロトタイプ作成
 * 心音センサ・振動モーターを使って鼓動が直接振動する機械を設計。
