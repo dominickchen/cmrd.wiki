@@ -47,9 +47,13 @@
 <a href="https://learn.adafruit.com/adafruit-drv2605-haptic-controller-breakout/arduino-code?fbclid=IwAR264Ij2MmiDTq9JztGuFFTByte19O1vQZIAdRxmtlpC27CC4Yt8r1gHGSM"><img src="https://i.gyazo.com/c4b2ea32c322b2c0344e885e419dd006.png" alt="Image from Gyazo" width="213"/></a><br>
 <br>
 ＜出力バイブレーション＞<br>
+* Vibrating Mini Motor Disc (PRODUCT ID: 1201)<br>
+<a href="https://www.adafruit.com/product/1201"><img src="https://i.gyazo.com/4f96c279351874b20904e0af3a20e7bb.png" alt="Image from Gyazo" width="295"/></a>
+
+
 <br>
 接続・参考↓<br>
-<a href="https://learn.adafruit.com/adafruit-drv2605-haptic-controller-breakout/arduino-code?fbclid=IwAR264Ij2MmiDTq9JztGuFFTByte19O1vQZIAdRxmtlpC27CC4Yt8r1gHGSM"><img src="https://i.gyazo.com/f6f945683d33fa5cf77c4dd2d543caf9.png" alt="Image from Gyazo" width="463"/></a><br>
+<a href="https://learn.sparkfun.com/tutorials/haptic-motor-driver-hook-up-guide?_ga=1.81207895.1922162431.1401877054&fbclid=IwAR1FKtB1WbPBeM4JNA9cqNmwmOTaQkBmNp7oTL5ipa903PXAnJh3OIPaZ2I"><img src="https://i.gyazo.com/f6f945683d33fa5cf77c4dd2d543caf9.png" alt="Image from Gyazo" width="463"/></a><br>
 
 ### 2. プロトタイプ作成
 * 心音センサ・振動モーターを使って鼓動が直接振動する機械を設計。
