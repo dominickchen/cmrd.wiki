@@ -51,7 +51,7 @@
 * フェルトの塊を作り、２〜３時間ほどかけてニードルを刺しつづける。
 * その際、機械が入るような形にするため、内側からもニードルを刺してポケットのような形を意識して作った。
 * ハート形になるように、ハートのくぼみの部分を多く刺し、形を整える。
-<a href="https://gyazo.com/6928c6a6fa6119e204926ce74bf3e80a"><img src="https://i.gyazo.com/6928c6a6fa6119e204926ce74bf3e80a.png" alt="Image from Gyazo" width="437"/></a>
+<a href="https://gyazo.com/31ad78267aada9e672ab48173e12e0cc"><img src="https://i.gyazo.com/31ad78267aada9e672ab48173e12e0cc.png" alt="Image from Gyazo" width="393"/></a>
 
 ### 4.Wi-fi 環境下における設計
 通常のArduinoをArduino wifiに変え、マイコンボードにシールド（センサが接続できるもの）を接続。
@@ -59,6 +59,7 @@
 受け取る側（バイブが伝わる方）と伝える側（センサが接続されている方）で分け、研究室のwifi環境下にて通信ができるようにした。
 <br>
 <a href="https://gyazo.com/dad26dd6b3fe478494d2f6ce79be99bc"><img src="https://i.gyazo.com/dad26dd6b3fe478494d2f6ce79be99bc.png" alt="Image from Gyazo" width="434"/></a>
+<a href="https://gyazo.com/94c1ec1b7f3217fd697dc05f3d5da799"><img src="https://i.gyazo.com/94c1ec1b7f3217fd697dc05f3d5da799.png" alt="Image from Gyazo" width="657"/></a>
  
 
 
