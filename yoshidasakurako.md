@@ -55,6 +55,9 @@
 
 ### 4.Wi-fi 環境下における設計
 通常のArduinoをArduino wifiに変え、マイコンボードにシールド（センサが接続できるもの）を接続。
+<br>
+受け取る側（バイブが伝わる方）と伝える側（センサが接続されている方）で分け、研究室のwifi環境下にて通信ができるようにした。
+<br>
 <a href="https://gyazo.com/dad26dd6b3fe478494d2f6ce79be99bc"><img src="https://i.gyazo.com/dad26dd6b3fe478494d2f6ce79be99bc.png" alt="Image from Gyazo" width="434"/></a>
  
 
