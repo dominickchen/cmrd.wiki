@@ -40,7 +40,7 @@
 使ったもの：<br>
 ＜出力モジュール（心拍センサ）＞<br>
 * Grove - Ear-clip Heart Rate Sensor<br>
-<a href="http://wiki.seeedstudio.com/Grove-Ear-clip_Heart_Rate_Sensor/?fbclid=IwAR2UQ4jSI4iyJmdUMkr0HQKgE83y1vl-8h3G8z1yYTYeInwvbyBDLja8eWA"><img src="https://i.gyazo.com/1c174fd622b32d7b5b4435cf6ec8e498.png" alt="Image from Gyazo" width="402"/></a>
+<a href="http://wiki.seeedstudio.com/Grove-Ear-clip_Heart_Rate_Sensor/?fbclid=IwAR2UQ4jSI4iyJmdUMkr0HQKgE83y1vl-8h3G8z1yYTYeInwvbyBDLja8eWA"><img src="https://i.gyazo.com/1c174fd622b32d7b5b4435cf6ec8e498.png" alt="Image from Gyazo" width="402"/></a><br>
 ＜モーター＞<br>
 * adafruit drv2605L<br>
 <a href="https://gyazo.com/c4b2ea32c322b2c0344e885e419dd006"><img src="https://i.gyazo.com/c4b2ea32c322b2c0344e885e419dd006.png" alt="Image from Gyazo" width="213"/></a><br>
