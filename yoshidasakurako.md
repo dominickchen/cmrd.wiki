@@ -44,7 +44,7 @@
 * 心音センサの特性上20秒ごとに1分間の心拍数が検知され、振動に伝わる仕組みになっている。<br>
 <a href="https://gyazo.com/3bf9ba411a6de5c993fe18335999e1ba"><img src="https://i.gyazo.com/3bf9ba411a6de5c993fe18335999e1ba.gif" alt="Image from Gyazo" width="180"/></a>
 <br>
-
+↑数字が20秒毎に表示されていく。
 
 ### 3. 外装をつくる
 * 羊毛フェルトを使い、専用のニードルで形作る。
