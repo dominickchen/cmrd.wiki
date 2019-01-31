@@ -55,7 +55,7 @@
 
 ### 4.Wi-fi 環境下における設計
 通常のArduinoをArduino wifiに変え、マイコンボードにシールド（センサが接続できるもの）を接続。
-<a href="https://gyazo.com/dd1b74922e68b66670f13aea5e2f22e2"><img src="https://i.gyazo.com/dd1b74922e68b66670f13aea5e2f22e2.jpg" alt="Image from Gyazo" width="5616"/></a>
+<a href="https://gyazo.com/dad26dd6b3fe478494d2f6ce79be99bc"><img src="https://i.gyazo.com/dad26dd6b3fe478494d2f6ce79be99bc.png" alt="Image from Gyazo" width="434"/></a>
  
 
 
