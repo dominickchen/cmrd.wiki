@@ -57,6 +57,7 @@
 通常のArduinoをArduino wifiに変え、マイコンボードにシールド（センサが接続できるもの）を接続。
 <a href="https://gyazo.com/dd1b74922e68b66670f13aea5e2f22e2"><img src="https://i.gyazo.com/dd1b74922e68b66670f13aea5e2f22e2.jpg" alt="Image from Gyazo" width="5616"/></a>
 
+
 ### 5. 完成・実験
 
 実験は計3回のタームに分けて行った。<br>
