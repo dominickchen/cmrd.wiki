@@ -44,17 +44,18 @@
 <br>
 ＜モーター＞<br>
 * adafruit drv2605L<br>
-<a href="https://gyazo.com/c4b2ea32c322b2c0344e885e419dd006"><img src="https://i.gyazo.com/c4b2ea32c322b2c0344e885e419dd006.png" alt="Image from Gyazo" width="213"/></a><br>
+<a href="https://learn.adafruit.com/adafruit-drv2605-haptic-controller-breakout/arduino-code?fbclid=IwAR264Ij2MmiDTq9JztGuFFTByte19O1vQZIAdRxmtlpC27CC4Yt8r1gHGSM"><img src="https://i.gyazo.com/c4b2ea32c322b2c0344e885e419dd006.png" alt="Image from Gyazo" width="213"/></a><br>
+<br>
 ＜出力バイブレーション＞<br>
-
+<br>
 接続・参考↓<br>
 <a href="https://learn.adafruit.com/adafruit-drv2605-haptic-controller-breakout/arduino-code?fbclid=IwAR264Ij2MmiDTq9JztGuFFTByte19O1vQZIAdRxmtlpC27CC4Yt8r1gHGSM"><img src="https://i.gyazo.com/f6f945683d33fa5cf77c4dd2d543caf9.png" alt="Image from Gyazo" width="463"/></a><br>
 
 ### 2. プロトタイプ作成
 * 心音センサ・振動モーターを使って鼓動が直接振動する機械を設計。
-<a href="https://gyazo.com/f66569f7ecdee2630397b2fb2ba82794"><img src="https://i.gyazo.com/f66569f7ecdee2630397b2fb2ba82794.gif" alt="Image from Gyazo" width="180"/></a>
+<img src="https://i.gyazo.com/f66569f7ecdee2630397b2fb2ba82794.gif" alt="Image from Gyazo" width="180"/></a>
 * 心音センサの特性上20秒ごとに1分間の心拍数が検知され、振動に伝わる仕組みになっている。<br>
-<a href="https://gyazo.com/3bf9ba411a6de5c993fe18335999e1ba"><img src="https://i.gyazo.com/3bf9ba411a6de5c993fe18335999e1ba.gif" alt="Image from Gyazo" width="180"/></a>
+<img src="https://i.gyazo.com/3bf9ba411a6de5c993fe18335999e1ba.gif" alt="Image from Gyazo" width="180"/></a>
 <br>
 ↑数字が20秒毎に表示されていく。
 
@@ -63,15 +64,15 @@
 * フェルトの塊を作り、２〜３時間ほどかけてニードルを刺しつづける。
 * その際、機械が入るような形にするため、内側からもニードルを刺してポケットのような形を意識して作った。
 * ハート形になるように、ハートのくぼみの部分を多く刺し、形を整える。
-<a href="https://gyazo.com/31ad78267aada9e672ab48173e12e0cc"><img src="https://i.gyazo.com/31ad78267aada9e672ab48173e12e0cc.png" alt="Image from Gyazo" width="393"/></a>
+<img src="https://i.gyazo.com/31ad78267aada9e672ab48173e12e0cc.png" alt="Image from Gyazo" width="393"/></a>
 
 ### 4.Wi-fi 環境下における設計
 通常のArduinoをArduino wifiに変え、マイコンボードにシールド（センサが接続できるもの）を接続。
 <br>
 受け取る側（バイブが伝わる方）と伝える側（センサが接続されている方）で分け、研究室のwifi環境下にて通信ができるようにした。
 <br>
-<a href="https://gyazo.com/dad26dd6b3fe478494d2f6ce79be99bc"><img src="https://i.gyazo.com/dad26dd6b3fe478494d2f6ce79be99bc.png" alt="Image from Gyazo" width="434"/></a>
-<a href="https://gyazo.com/94c1ec1b7f3217fd697dc05f3d5da799"><img src="https://i.gyazo.com/94c1ec1b7f3217fd697dc05f3d5da799.png" alt="Image from Gyazo" width="657"/></a>
+<img src="https://i.gyazo.com/dad26dd6b3fe478494d2f6ce79be99bc.png" alt="Image from Gyazo" width="434"/></a>
+<img src="https://i.gyazo.com/94c1ec1b7f3217fd697dc05f3d5da799.png" alt="Image from Gyazo" width="657"/></a>
  
 
 
@@ -79,7 +80,7 @@
  【実験概要】
 ２つの部屋を用意し、それぞれ一人ずつ被験者が入る。（鼓動を伝える側と伝わる側）
 <セットアップ図>
-<a href="https://gyazo.com/a8af05411ed000d396928b4bdec35459"><img src="https://i.gyazo.com/a8af05411ed000d396928b4bdec35459.png" alt="Image from Gyazo" width="3508"/></a>
+<img src="https://i.gyazo.com/a8af05411ed000d396928b4bdec35459.png" alt="Image from Gyazo" width="3508"/></a>
 実験は計3回のタームに分けて行った。<br>
 ・ターム1：通常通りの通話を3分間行う<br>
 ・ターム2：実際に心臓電話を触った上での通話を3分間通話を行う<br>
