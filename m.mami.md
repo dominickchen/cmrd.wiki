@@ -10,12 +10,12 @@
 モバイルメディアの延長としてのSNS観の形成および個人的なSNS史の可能性  
 [論文はこちら](https://drive.google.com/open?id=1kzhj6P6iNHB1sBqrIb6nyBQOIycjxxqu)
 ## Who
-4年(1期)：水品真実
+4年(1期)：M.Mami
 ## When
 平成30年度卒業論文
 ## What
 Twitterアカウントのつぶやきを分析・保存するwebサービス  
-[水品制作物動画](https://drive.google.com/file/d/183nAcJyTGYb8VQUjQSuaUClU-RBkxVtr/view?usp=sharing)
+[制作物動画](https://drive.google.com/file/d/183nAcJyTGYb8VQUjQSuaUClU-RBkxVtr/view?usp=sharing)
 ## Why
 *  SNSにおける記録をアーカイブするため
 *  ユーザーの記憶と記録のズレをユーザー自身に楽しんでもらうため
@@ -33,7 +33,7 @@ Twitterアカウントのつぶやきを分析・保存するwebサービス
 * 初期の案では、ツイートを分析し、その分析データを元に評価軸（積極的or消極的など）にユーザーをマッピング→保存する予定だった。
 * マッピングされたユーザーは自分にどのような傾向があるのか把握することができ、かつ周りの人（フォロワーや有名人）がどのような位置にいるのか理解することができる。  
 そうすることにより、ユーザーのSNS環境を含めた状況を客観的に見返すことができるのではないかと思っていた。
-* 当時はTwitterログイン機能をつけることで鍵垢からの利用できるようにし、先行事例と差別化しようとしていた。
+* 当時はTwitterログイン機能をつけることで鍵垢からも利用できるようにし、先行事例と差別化しようとしていた。
 [初期イメージ](https://drive.google.com/file/d/1ciWVWd1a2lPLzi2oDY1a500x8nXo5yr6/view?usp=sharing)
 
 ### 2.制作（実際）のスケジュール
